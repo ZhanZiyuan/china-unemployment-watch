@@ -1,7 +1,7 @@
 {
   "algorithm_version": "sector-pressure-1.0.0",
-  "dataset_version": "f1a2c761376325989f7a67f85c59081c78f770ce659cdeeb511b21a744dedf27",
-  "core_dataset_version": "de656430e957984e6914378b2e852c224b7839031ba852afa6b5d9a93c0149fa",
+  "dataset_version": "3345e0c6c3d4c7427931e22c81ba45c0af780d6cdf17d016775d7ffff4d829d5",
+  "core_dataset_version": "54d0d2abceec0bb43da29a7ef643c2b71a9b7096e6e0f57ea45b14fb60d5e166",
   "calibration_sha256": "8780c1b6a0863fd1270529b7e74152fa311f66a09ddc9f1c138789ab423fd604",
   "pressure": {
     "status": "exploratory",
@@ -327,6 +327,13 @@
           "end": "2026-10-31"
         },
         "value": 0.3528
+      },
+      {
+        "observation_period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30"
+        },
+        "value": 0.4797
       }
     ]
   },

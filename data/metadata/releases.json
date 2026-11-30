@@ -526,5 +526,11 @@
     "listedDate": "2026-07-15",
     "title": "上半年经济运行在合理区间 新动能快速成长",
     "kind": "nbs-labour"
+  },
+  "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00": {
+    "suffix": "202611/t20261130_1965955.html",
+    "listedDate": "2026-11-30",
+    "title": "2026年11月中国采购经理指数运行情况",
+    "kind": "nbs-pmi"
   }
 }

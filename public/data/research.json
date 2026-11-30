@@ -1,6 +1,6 @@
 {
   "schema_version": "research-1.0.0",
-  "dataset_version": "f1a2c761376325989f7a67f85c59081c78f770ce659cdeeb511b21a744dedf27",
+  "dataset_version": "3345e0c6c3d4c7427931e22c81ba45c0af780d6cdf17d016775d7ffff4d829d5",
   "series": [
     {
       "source_id": "nbs-pmi",
@@ -874,6 +874,25 @@
       "publication_date": "2026-10-31",
       "raw_sha256": "9b9fb05abd638bc38fd709db8bf467795f9705f9c4b253117cdc4ef001329f28",
       "evidence": "建筑业商务活动指数为48.0%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "construction_pmi_activity",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 49.5,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "建筑业商务活动指数为49.5%",
       "revision_id": null
     },
     {
@@ -1752,6 +1771,25 @@
     },
     {
       "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "construction_pmi_employment",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 41.8,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "建筑业从业人员指数为41.8%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901737.html",
       "series_id": "construction_pmi_orders",
       "observation_period": {
@@ -2622,6 +2660,25 @@
       "publication_date": "2026-10-31",
       "raw_sha256": "9b9fb05abd638bc38fd709db8bf467795f9705f9c4b253117cdc4ef001329f28",
       "evidence": "建筑业新订单指数为40.0%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "construction_pmi_orders",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 45.5,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "建筑业新订单指数为45.5%",
       "revision_id": null
     },
     {
@@ -3614,6 +3671,25 @@
     },
     {
       "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "manufacturing_pmi_orders",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 49.4,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "2026年11月 新订单 49.4",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901737.html",
       "series_id": "manufacturing_pmi_production",
       "observation_period": {
@@ -4484,6 +4560,25 @@
       "publication_date": "2026-10-31",
       "raw_sha256": "9b9fb05abd638bc38fd709db8bf467795f9705f9c4b253117cdc4ef001329f28",
       "evidence": "2026年10月 生产 49.8",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "manufacturing_pmi_production",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 50.5,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "2026年11月 生产 50.5",
       "revision_id": null
     },
     {
@@ -16990,6 +17085,25 @@
     },
     {
       "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "services_pmi_activity",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 49.7,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "服务业商务活动指数为49.7%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901737.html",
       "series_id": "services_pmi_employment",
       "observation_period": {
@@ -17860,6 +17974,25 @@
       "publication_date": "2026-10-31",
       "raw_sha256": "9b9fb05abd638bc38fd709db8bf467795f9705f9c4b253117cdc4ef001329f28",
       "evidence": "服务业从业人员指数为46.7%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "services_pmi_employment",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 46.5,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "服务业从业人员指数为46.5%",
       "revision_id": null
     },
     {
@@ -18735,63 +18868,82 @@
       "raw_sha256": "9b9fb05abd638bc38fd709db8bf467795f9705f9c4b253117cdc4ef001329f28",
       "evidence": "服务业新订单指数为45.2%",
       "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "series_id": "services_pmi_orders",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 45.8,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-11-30T13:30:21.026Z",
+      "published_at": "2026-11-30T01:30:00.000Z",
+      "publication_date": "2026-11-30",
+      "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
+      "evidence": "服务业新订单指数为45.8%",
+      "revision_id": null
     }
   ],
   "coverage": [
     {
       "series_id": "construction_pmi_activity",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "construction_pmi_orders",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "construction_pmi_employment",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "services_pmi_activity",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "services_pmi_orders",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "services_pmi_employment",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "manufacturing_pmi_production",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "manufacturing_pmi_orders",
-      "count": 46,
+      "count": 47,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
