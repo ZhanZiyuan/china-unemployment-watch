@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "54d0d2abceec0bb43da29a7ef643c2b71a9b7096e6e0f57ea45b14fb60d5e166",
+  "dataset_version": "cbeb2444058d0fb8377597a41b4eb446fdfb7272abe158e8ad14f3f0e4b90170",
   "algorithm_version": "pmi-demand-1.0.0",
-  "generated_at": "2026-11-30T13:30:30.373Z",
+  "generated_at": "2026-12-01T20:58:16.343Z",
   "observation_start": "2023-01-01",
   "observation_end": "2026-11-30",
   "quality_status": "partial_coverage",
   "latest": "/data/latest.json",
-  "sha256": "3b18d86627399b2f64a844af5c4b316c860a0a25b04947adb7cb5f8290ccf50c",
+  "sha256": "6bd10bf86621ae8d7ca493b7db2e81e0a5767e39e84e76f04d5fb62738c78106",
   "health": "/data/collection-status.json"
 }
