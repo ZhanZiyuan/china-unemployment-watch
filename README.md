@@ -34,7 +34,7 @@ The experimental employment demand index averages two robustly standardized PMI 
 
 [Data sources and coverage](docs/data-sources.md) · [Methodology and backtest](docs/methodology.md) · [Pipeline and deployment](docs/data-pipeline.md) · [Repository audit](docs/repository-audit.md)
 
-The sector pressure score and publication-aware rolling comparison are published separately. The added features did not consistently improve over the PMI benchmark in the initial held-out sample.
+The sector pressure score and publication-aware rolling comparison are published separately. The [PMI input correction](docs/pmi-correction.md) covers January 2023 through November 2026. The corrected rolling tests provide insufficient evidence to replace the benchmark.
 
 [Multidimensional sources](docs/multidimensional-data.md) · [Model methodology and results](docs/multidimensional-methodology.md) · [Financial data access](docs/financial-data.md)
 
@@ -63,7 +63,7 @@ Open [localhost:9002](http://localhost:9002/).
 
 - `pnpm fetch-data` collects recent releases and confirmed revisions.
 - `pnpm fetch-data --backfill` attempts the initial historical collection.
-- `pnpm fetch-data --from-archive` regenerates the publication offline from the archived evidence.
+- `pnpm fetch-data --from-archive` verifies processed observations against archived releases and republishes them offline. See the [correction procedure](docs/pmi-correction.md) for re-extraction.
 - `pnpm fetch-research` updates the additional official sources. Add `--backfill` for the initial window.
 - `pnpm build-research-models` rebuilds the independent research model report offline. Rerun it after either snapshot changes.
 

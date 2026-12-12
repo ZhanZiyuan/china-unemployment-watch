@@ -2,10 +2,10 @@
   "algorithm_version": "pmi-demand-1.0.0",
   "baseline_start": "2023-01-01",
   "baseline_end": "2024-12-31",
-  "observations_sha256": "84727b73be674808843e75f36833f6e57e6fdc35815e38de9cde5bf057368723",
+  "observations_sha256": "bff861d1ae8d9860ae6845f9ee4a2d6fd69189cd0222ea974cce6804a5c55ecd",
   "manufacturing_pmi_employment": {
-    "median": 49.55,
-    "scale": 1.0378200000000042,
+    "median": 48.1,
+    "scale": 0.1482600000000021,
     "n": 24
   },
   "nonmanufacturing_pmi_employment": {

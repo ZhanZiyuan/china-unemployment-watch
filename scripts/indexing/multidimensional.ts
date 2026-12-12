@@ -14,7 +14,7 @@ import { horizons, rollingBacktest } from './multivariate-backtest';
 import { compareModels, describeLags } from './model-comparison';
 
 export const researchModelFile = 'public/data/research-models.json';
-const calibrationFile = 'data/metadata/multidimensional-calibration-v1.json';
+export const calibrationFile = 'data/metadata/multidimensional-calibration-v1.json';
 const ids = ['manufacturing_pmi_employment', 'construction_pmi_employment', 'services_pmi_employment'] as const;
 const calibrationOrigin = localMidnight('2025-01-15');
 const parameter = z.object({ median: z.number(), scale: z.number().positive(), n: z.number().int().min(18) }).strict();

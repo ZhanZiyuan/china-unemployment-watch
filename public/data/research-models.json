@@ -1,8 +1,8 @@
 {
   "algorithm_version": "sector-pressure-1.0.0",
   "dataset_version": "3345e0c6c3d4c7427931e22c81ba45c0af780d6cdf17d016775d7ffff4d829d5",
-  "core_dataset_version": "cbeb2444058d0fb8377597a41b4eb446fdfb7272abe158e8ad14f3f0e4b90170",
-  "calibration_sha256": "8780c1b6a0863fd1270529b7e74152fa311f66a09ddc9f1c138789ab423fd604",
+  "core_dataset_version": "d9136561ffb4e4000cfe6b3300e9b00eed55d5a1a33fe01cc3916c1f1dda2386",
+  "calibration_sha256": "0b9dfcbf4948fa0220b2b3d34a91188440ca1bea89d8067464af8e6f60d12c9f",
   "pressure": {
     "status": "exploratory",
     "values": [
@@ -11,329 +11,329 @@
           "start": "2023-01-01",
           "end": "2023-01-31"
         },
-        "value": -0.2595
+        "value": 1.0734
       },
       {
         "observation_period": {
           "start": "2023-02-01",
           "end": "2023-02-28"
         },
-        "value": -3.4849
+        "value": -3.6901
       },
       {
         "observation_period": {
           "start": "2023-03-01",
           "end": "2023-03-31"
         },
-        "value": -2.851
+        "value": -3.2169
       },
       {
         "observation_period": {
           "start": "2023-04-01",
           "end": "2023-04-30"
         },
-        "value": -0.7545
+        "value": -2.5692
       },
       {
         "observation_period": {
           "start": "2023-05-01",
           "end": "2023-05-31"
         },
-        "value": -0.6646
+        "value": -1.7406
       },
       {
         "observation_period": {
           "start": "2023-06-01",
           "end": "2023-06-30"
         },
-        "value": 0.2326
+        "value": -0.2974
       },
       {
         "observation_period": {
           "start": "2023-07-01",
           "end": "2023-07-31"
         },
-        "value": 0.0324
+        "value": 0.0163
       },
       {
         "observation_period": {
           "start": "2023-08-01",
           "end": "2023-08-31"
         },
-        "value": -0.381
+        "value": 0.0526
       },
       {
         "observation_period": {
           "start": "2023-09-01",
           "end": "2023-09-30"
         },
-        "value": -0.4248
+        "value": -0.1197
       },
       {
         "observation_period": {
           "start": "2023-10-01",
           "end": "2023-10-31"
         },
-        "value": 0.114
+        "value": 0.3227
       },
       {
         "observation_period": {
           "start": "2023-11-01",
           "end": "2023-11-30"
         },
-        "value": -0.0969
+        "value": -0.1451
       },
       {
         "observation_period": {
           "start": "2023-12-01",
           "end": "2023-12-31"
         },
-        "value": 0.0989
+        "value": 0.2756
       },
       {
         "observation_period": {
           "start": "2024-01-01",
           "end": "2024-01-31"
         },
-        "value": 0.0624
+        "value": 1.0099
       },
       {
         "observation_period": {
           "start": "2024-02-01",
           "end": "2024-02-29"
         },
-        "value": -0.0373
+        "value": 1.135
       },
       {
         "observation_period": {
           "start": "2024-03-01",
           "end": "2024-03-31"
         },
-        "value": -1.128
+        "value": -0.0199
       },
       {
         "observation_period": {
           "start": "2024-04-01",
           "end": "2024-04-30"
         },
-        "value": -0.884
+        "value": -0.1614
       },
       {
         "observation_period": {
           "start": "2024-05-01",
           "end": "2024-05-31"
         },
-        "value": 0.1943
+        "value": 0.2103
       },
       {
         "observation_period": {
           "start": "2024-06-01",
           "end": "2024-06-30"
         },
-        "value": 0.4802
+        "value": 0.4642
       },
       {
         "observation_period": {
           "start": "2024-07-01",
           "end": "2024-07-31"
         },
-        "value": 0.6841
+        "value": 0.1541
       },
       {
         "observation_period": {
           "start": "2024-08-01",
           "end": "2024-08-31"
         },
-        "value": 1.0356
+        "value": 0.8268
       },
       {
         "observation_period": {
           "start": "2024-09-01",
           "end": "2024-09-30"
         },
-        "value": 1.0117
+        "value": 0.8993
       },
       {
         "observation_period": {
           "start": "2024-10-01",
           "end": "2024-10-31"
         },
-        "value": 0.2779
+        "value": -0.252
       },
       {
         "observation_period": {
           "start": "2024-11-01",
           "end": "2024-11-30"
         },
-        "value": 0.2784
+        "value": 0.4551
       },
       {
         "observation_period": {
           "start": "2024-12-01",
           "end": "2024-12-31"
         },
-        "value": 0.013
+        "value": 0.4787
       },
       {
         "observation_period": {
           "start": "2025-01-01",
           "end": "2025-01-31"
         },
-        "value": 0.1559
+        "value": 0.0435
       },
       {
         "observation_period": {
           "start": "2025-02-01",
           "end": "2025-02-28"
         },
-        "value": -0.4543
+        "value": -1.0806
       },
       {
         "observation_period": {
           "start": "2025-03-01",
           "end": "2025-03-31"
         },
-        "value": -0.2621
+        "value": 0.2357
       },
       {
         "observation_period": {
           "start": "2025-04-01",
           "end": "2025-04-30"
         },
-        "value": 0.6654
+        "value": 1.0027
       },
       {
         "observation_period": {
           "start": "2025-05-01",
           "end": "2025-05-31"
         },
-        "value": 0.4618
+        "value": 0.5421
       },
       {
         "observation_period": {
           "start": "2025-06-01",
           "end": "2025-06-30"
         },
-        "value": 0.4168
+        "value": 1.0752
       },
       {
         "observation_period": {
           "start": "2025-07-01",
           "end": "2025-07-31"
         },
-        "value": 0.6012
+        "value": 0.7778
       },
       {
         "observation_period": {
           "start": "2025-08-01",
           "end": "2025-08-31"
         },
-        "value": 0.6543
+        "value": 1.0879
       },
       {
         "observation_period": {
           "start": "2025-09-01",
           "end": "2025-09-30"
         },
-        "value": 0.8729
+        "value": 0.0218
       },
       {
         "observation_period": {
           "start": "2025-10-01",
           "end": "2025-10-31"
         },
-        "value": 1.035
+        "value": 0.3445
       },
       {
         "observation_period": {
           "start": "2025-11-01",
           "end": "2025-11-30"
         },
-        "value": 0.8812
+        "value": 0.0943
       },
       {
         "observation_period": {
           "start": "2025-12-01",
           "end": "2025-12-31"
         },
-        "value": -0.193
+        "value": -0.0163
       },
       {
         "observation_period": {
           "start": "2026-01-01",
           "end": "2026-01-31"
         },
-        "value": 0.3137
+        "value": 0.2013
       },
       {
         "observation_period": {
           "start": "2026-02-01",
           "end": "2026-02-28"
         },
-        "value": 0.6297
+        "value": 0.5494
       },
       {
         "observation_period": {
           "start": "2026-03-01",
           "end": "2026-03-31"
         },
-        "value": 0.1375
+        "value": -0.3282
       },
       {
         "observation_period": {
           "start": "2026-04-01",
           "end": "2026-04-30"
         },
-        "value": 0.2538
+        "value": -0.9827
       },
       {
         "observation_period": {
           "start": "2026-05-01",
           "end": "2026-05-31"
         },
-        "value": 0.4043
+        "value": -0.6074
       },
       {
         "observation_period": {
           "start": "2026-06-01",
           "end": "2026-06-30"
         },
-        "value": -0.0785
+        "value": -0.4478
       },
       {
         "observation_period": {
           "start": "2026-07-01",
           "end": "2026-07-31"
         },
-        "value": 1.0027
+        "value": -1.0012
       },
       {
         "observation_period": {
           "start": "2026-08-01",
           "end": "2026-08-31"
         },
-        "value": 0.4007
+        "value": -0.611
       },
       {
         "observation_period": {
           "start": "2026-09-01",
           "end": "2026-09-30"
         },
-        "value": 0.1137
+        "value": -0.2557
       },
       {
         "observation_period": {
           "start": "2026-10-01",
           "end": "2026-10-31"
         },
-        "value": 0.3528
+        "value": -0.3699
       },
       {
         "observation_period": {
           "start": "2026-11-01",
           "end": "2026-11-30"
         },
-        "value": 0.4797
+        "value": -0.0181
       }
     ]
   },
@@ -353,7 +353,7 @@
           "training_first": "2023-03-01",
           "training_last": "2024-10-01",
           "input": {
-            "manufacturing_employment": 50,
+            "manufacturing_employment": 48.4,
             "nonmanufacturing_employment": 45.8,
             "construction_employment": 42.7,
             "services_employment": 46.4,
@@ -369,15 +369,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 4.9880860712145445,
-              "intercept": -0.02796187073439124,
+              "estimate": 4.957516626286479,
+              "intercept": -0.03699017838880764,
               "coefficients": {
-                "sector_demand": -0.03866310294192566
+                "sector_demand": -0.016288422776841796
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 18
                 },
                 "nonmanufacturing_employment": {
@@ -389,15 +389,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 4.988791607224468,
-              "intercept": -0.029398646860870112,
+              "estimate": 4.962334562459495,
+              "intercept": -0.036251529787775835,
               "coefficients": {
-                "sector_demand": -0.04174561883869223
+                "sector_demand": -0.021486661250518485
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 18
                 },
                 "construction_employment": {
@@ -414,16 +414,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 4.995173955118683,
-              "intercept": -0.028155390355652735,
+              "estimate": 4.964474711899488,
+              "intercept": -0.03537926271036704,
               "coefficients": {
-                "sector_demand": -0.04673276751327813,
-                "property_starts_cumulative_yoy": 0.006910161310410836
+                "sector_demand": -0.02449248518193964,
+                "property_starts_cumulative_yoy": 0.003414735509472835
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 18
                 },
                 "construction_employment": {
@@ -445,17 +445,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 4.954795668923966,
-              "intercept": -0.01958636570187868,
+              "estimate": 4.937496923095924,
+              "intercept": -0.01877875905840873,
               "coefficients": {
-                "sector_demand": -0.016631404907112887,
-                "property_starts_cumulative_yoy": 0.012639819231607277,
-                "manufacturing_production": -0.036332213001500975
+                "sector_demand": -0.0031955215295204585,
+                "property_starts_cumulative_yoy": 0.013026294873355024,
+                "manufacturing_production": -0.04659416052092092
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 18
                 },
                 "construction_employment": {
@@ -493,7 +493,7 @@
           "training_first": "2023-03-01",
           "training_last": "2024-11-01",
           "input": {
-            "manufacturing_employment": 50.8,
+            "manufacturing_employment": 48.2,
             "nonmanufacturing_employment": 45.4,
             "construction_employment": 40.7,
             "services_employment": 46.2,
@@ -509,15 +509,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 4.977064920599625,
-              "intercept": -0.02530827615426122,
+              "estimate": 4.972999054246926,
+              "intercept": -0.03460422651428684,
               "coefficients": {
-                "sector_demand": -0.04222201808773056
+                "sector_demand": -0.01690893608486086
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "nonmanufacturing_employment": {
@@ -529,15 +529,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 4.989705658711143,
-              "intercept": -0.027394371266712843,
+              "estimate": 4.980699446243374,
+              "intercept": -0.0338579650958953,
               "coefficients": {
-                "sector_demand": -0.042540643052063856
+                "sector_demand": -0.02191486140624091
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "construction_employment": {
@@ -554,16 +554,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 4.993866756235553,
-              "intercept": -0.026009133090653072,
+              "estimate": 4.984298592925473,
+              "intercept": -0.032804561889103016,
               "coefficients": {
-                "sector_demand": -0.047350551778554295,
-                "property_starts_cumulative_yoy": 0.006869377947425538
+                "sector_demand": -0.025094367462054366,
+                "property_starts_cumulative_yoy": 0.0035364315516985467
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "construction_employment": {
@@ -585,17 +585,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 4.950665288142889,
-              "intercept": -0.018356960112219683,
+              "estimate": 4.928484884463707,
+              "intercept": -0.016967731449734756,
               "coefficients": {
-                "sector_demand": -0.022641915478142347,
-                "property_starts_cumulative_yoy": 0.012340251684115027,
-                "manufacturing_production": -0.03854060228841577
+                "sector_demand": -0.005479473945421797,
+                "property_starts_cumulative_yoy": 0.013465754193655335,
+                "manufacturing_production": -0.05544795137746751
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "construction_employment": {
@@ -633,7 +633,7 @@
           "training_first": "2023-03-01",
           "training_last": "2024-12-01",
           "input": {
-            "manufacturing_employment": 51.1,
+            "manufacturing_employment": 48.6,
             "nonmanufacturing_employment": 46.5,
             "construction_employment": 45.6,
             "services_employment": 46.7,
@@ -649,15 +649,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.348761857696986,
-              "intercept": -0.01694864335469245,
+              "estimate": 5.343022676482588,
+              "intercept": -0.026390054536706783,
               "coefficients": {
-                "sector_demand": -0.048442121610587974
+                "sector_demand": -0.01923883605670109
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "nonmanufacturing_employment": {
@@ -669,15 +669,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.35760968259492,
-              "intercept": -0.019634831865444312,
+              "estimate": 5.347605628085088,
+              "intercept": -0.025611702898848586,
               "coefficients": {
-                "sector_demand": -0.047303758101078286
+                "sector_demand": -0.02505235651937953
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -694,16 +694,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.3215981118567335,
-              "intercept": -0.017902832504713057,
+              "estimate": 5.310251170079429,
+              "intercept": -0.023174756641784835,
               "coefficients": {
-                "sector_demand": -0.053541485041879715,
-                "property_starts_cumulative_yoy": 0.008450832827412309
+                "sector_demand": -0.03227965387994144,
+                "property_starts_cumulative_yoy": 0.0077994442383741
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -725,17 +725,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.29301317537027,
-              "intercept": -0.012909263612619605,
+              "estimate": 5.250548113985467,
+              "intercept": -0.009195707540342952,
               "coefficients": {
-                "sector_demand": -0.038291709760131354,
-                "property_starts_cumulative_yoy": 0.011987620050504551,
-                "manufacturing_production": -0.024883186231416585
+                "sector_demand": -0.01751360654294527,
+                "property_starts_cumulative_yoy": 0.016928558770441807,
+                "manufacturing_production": -0.04900073024012336
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -773,7 +773,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-03-01",
           "input": {
-            "manufacturing_employment": 51.8,
+            "manufacturing_employment": 48.2,
             "nonmanufacturing_employment": 45.8,
             "construction_employment": 41.4,
             "services_employment": 46.5,
@@ -789,15 +789,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.147282997202134,
-              "intercept": -0.02378991370706767,
+              "estimate": 5.171910227770033,
+              "intercept": -0.03054169891421861,
               "coefficients": {
-                "sector_demand": -0.04740175515823063
+                "sector_demand": -0.02181135901242199
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "nonmanufacturing_employment": {
@@ -809,15 +809,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.166493398892344,
-              "intercept": -0.026375005959410766,
+              "estimate": 5.177421916057857,
+              "intercept": -0.030355055587260323,
               "coefficients": {
-                "sector_demand": -0.04194698280275161
+                "sector_demand": -0.02494501044458073
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "construction_employment": {
@@ -834,16 +834,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.159607873291509,
-              "intercept": -0.020114180596384507,
+              "estimate": 5.177527714426766,
+              "intercept": -0.02211945159267706,
               "coefficients": {
-                "sector_demand": -0.05218376673487673,
-                "property_starts_cumulative_yoy": 0.015501255397457564
+                "sector_demand": -0.03675225387105711,
+                "property_starts_cumulative_yoy": 0.01605158510590207
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "construction_employment": {
@@ -865,17 +865,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.1276505363055715,
-              "intercept": -0.013074818304644738,
+              "estimate": 5.124431526573806,
+              "intercept": -0.009796705397877116,
               "coefficients": {
-                "sector_demand": -0.031044804186546898,
-                "property_starts_cumulative_yoy": 0.018653076764398306,
-                "manufacturing_production": -0.0386336283141454
+                "sector_demand": -0.01858045276255658,
+                "property_starts_cumulative_yoy": 0.021249762808430432,
+                "manufacturing_production": -0.05365409306995848
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "construction_employment": {
@@ -913,7 +913,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-04-01",
           "input": {
-            "manufacturing_employment": 49.2,
+            "manufacturing_employment": 47.9,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 37.8,
             "services_employment": 46.8,
@@ -929,15 +929,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.112340849490696,
-              "intercept": -0.02929637135647104,
+              "estimate": 5.09226285926667,
+              "intercept": -0.037454843270208614,
               "coefficients": {
-                "sector_demand": -0.05465541886432618
+                "sector_demand": -0.021643246348647886
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.75,
-                  "scale": 1.186080000000001,
+                  "median": 48.150000000000006,
+                  "scale": 0.14825999999999684,
                   "n": 22
                 },
                 "nonmanufacturing_employment": {
@@ -949,15 +949,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.100118328198127,
-              "intercept": -0.032003673854402226,
+              "estimate": 5.090914080119434,
+              "intercept": -0.03674918674992462,
               "coefficients": {
-                "sector_demand": -0.04235262623042529
+                "sector_demand": -0.023726014619924813
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.75,
-                  "scale": 1.186080000000001,
+                  "median": 48.150000000000006,
+                  "scale": 0.14825999999999684,
                   "n": 22
                 },
                 "construction_employment": {
@@ -974,16 +974,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.108765712162784,
-              "intercept": -0.026770572901095985,
+              "estimate": 5.106431608406759,
+              "intercept": -0.030366405824658306,
               "coefficients": {
-                "sector_demand": -0.05323008461269865,
-                "property_starts_cumulative_yoy": 0.015772490974501587
+                "sector_demand": -0.035969335713790976,
+                "property_starts_cumulative_yoy": 0.016766257310430167
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.75,
-                  "scale": 1.186080000000001,
+                  "median": 48.150000000000006,
+                  "scale": 0.14825999999999684,
                   "n": 22
                 },
                 "construction_employment": {
@@ -1005,17 +1005,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.129370798454817,
-              "intercept": -0.0200292442622309,
+              "estimate": 5.137658721151675,
+              "intercept": -0.018665021645861715,
               "coefficients": {
-                "sector_demand": -0.029532078522371323,
-                "property_starts_cumulative_yoy": 0.0192344189207005,
-                "manufacturing_production": -0.04097151102981396
+                "sector_demand": -0.017913922914736126,
+                "property_starts_cumulative_yoy": 0.021763935147745026,
+                "manufacturing_production": -0.052442619512577726
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.75,
-                  "scale": 1.186080000000001,
+                  "median": 48.150000000000006,
+                  "scale": 0.14825999999999684,
                   "n": 22
                 },
                 "construction_employment": {
@@ -1053,7 +1053,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-05-01",
           "input": {
-            "manufacturing_employment": 49.8,
+            "manufacturing_employment": 48.1,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 39.5,
             "services_employment": 46.6,
@@ -1069,15 +1069,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 4.988921881663262,
-              "intercept": -0.029977458502998044,
+              "estimate": 4.969453185612926,
+              "intercept": -0.03938544206812753,
               "coefficients": {
-                "sector_demand": -0.051446854324846025
+                "sector_demand": -0.019060580945350788
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "nonmanufacturing_employment": {
@@ -1089,15 +1089,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 4.9862615191837145,
-              "intercept": -0.03421963805860383,
+              "estimate": 4.973238637534582,
+              "intercept": -0.03914648522787325,
               "coefficients": {
-                "sector_demand": -0.03948890191162914
+                "sector_demand": -0.021247668908813896
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "construction_employment": {
@@ -1114,16 +1114,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.0025567798205595,
-              "intercept": -0.029355946411152883,
+              "estimate": 4.992307393256046,
+              "intercept": -0.033047239022975176,
               "coefficients": {
-                "sector_demand": -0.049581101965503346,
-                "property_starts_cumulative_yoy": 0.015313252876703706
+                "sector_demand": -0.032746966431928495,
+                "property_starts_cumulative_yoy": 0.01548488380518635
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "construction_employment": {
@@ -1145,17 +1145,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.003201710935129,
-              "intercept": -0.023241744178940267,
+              "estimate": 5.000554664753405,
+              "intercept": -0.0216907354096768,
               "coefficients": {
-                "sector_demand": -0.028992816022828178,
-                "property_starts_cumulative_yoy": 0.017465992308257655,
-                "manufacturing_production": -0.03537144446571818
+                "sector_demand": -0.014458672701584652,
+                "property_starts_cumulative_yoy": 0.018889667823139205,
+                "manufacturing_production": -0.05033644186790368
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "construction_employment": {
@@ -1193,7 +1193,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-06-01",
           "input": {
-            "manufacturing_employment": 50.2,
+            "manufacturing_employment": 47.9,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 39.9,
             "services_employment": 46.4,
@@ -1209,15 +1209,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 4.981117071191688,
-              "intercept": -0.03163365783090255,
+              "estimate": 4.98477218111918,
+              "intercept": -0.037507688328049044,
               "coefficients": {
-                "sector_demand": -0.05155699322425451
+                "sector_demand": -0.01943066731909517
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "nonmanufacturing_employment": {
@@ -1229,15 +1229,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 4.986347336473733,
-              "intercept": -0.03474166037075387,
+              "estimate": 4.986429421505962,
+              "intercept": -0.037584340274950424,
               "coefficients": {
-                "sector_demand": -0.03702617374930655
+                "sector_demand": -0.020540078778680918
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "construction_employment": {
@@ -1254,16 +1254,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.026295155855526,
-              "intercept": -0.030403032011255108,
+              "estimate": 5.0337035340713046,
+              "intercept": -0.032043303971653045,
               "coefficients": {
-                "sector_demand": -0.04581245199401037,
-                "property_starts_cumulative_yoy": 0.014437392695908468
+                "sector_demand": -0.030093580486169495,
+                "property_starts_cumulative_yoy": 0.014418108697510769
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "construction_employment": {
@@ -1285,17 +1285,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.026381373455809,
-              "intercept": -0.02141801103062494,
+              "estimate": 5.0315032135274125,
+              "intercept": -0.018937981998565633,
               "coefficients": {
-                "sector_demand": -0.02521467241072555,
-                "property_starts_cumulative_yoy": 0.017471726211111364,
-                "manufacturing_production": -0.03735313481740389
+                "sector_demand": -0.01316556620261857,
+                "property_starts_cumulative_yoy": 0.018758941763685616,
+                "manufacturing_production": -0.048950106651820424
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "construction_employment": {
@@ -1333,7 +1333,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-07-01",
           "input": {
-            "manufacturing_employment": 49.4,
+            "manufacturing_employment": 48,
             "nonmanufacturing_employment": 45.6,
             "construction_employment": 40.9,
             "services_employment": 46.4,
@@ -1349,15 +1349,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.209439347835165,
-              "intercept": -0.02308881966798167,
+              "estimate": 5.193361311812082,
+              "intercept": -0.026122555862853253,
               "coefficients": {
-                "sector_demand": -0.05193597353556302
+                "sector_demand": -0.025275934438001846
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.8,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "nonmanufacturing_employment": {
@@ -1369,15 +1369,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.206070588187824,
-              "intercept": -0.02468020083371828,
+              "estimate": 5.195340040244511,
+              "intercept": -0.02634912268090175,
               "coefficients": {
-                "sector_demand": -0.045518867632493666
+                "sector_demand": -0.028097784133877923
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.8,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "construction_employment": {
@@ -1394,16 +1394,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.268881416491039,
-              "intercept": -0.01989332006578365,
+              "estimate": 5.264354742258947,
+              "intercept": -0.019860252952441412,
               "coefficients": {
-                "sector_demand": -0.05818071994666696,
-                "property_starts_cumulative_yoy": 0.02123126040412946
+                "sector_demand": -0.041996097494417,
+                "property_starts_cumulative_yoy": 0.022230117520533995
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.8,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "construction_employment": {
@@ -1425,17 +1425,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.276094361715969,
-              "intercept": -0.013111845539250346,
+              "estimate": 5.284278819685313,
+              "intercept": -0.008747532157572818,
               "coefficients": {
-                "sector_demand": -0.03750481119802206,
-                "property_starts_cumulative_yoy": 0.023736480776455654,
-                "manufacturing_production": -0.03490857826227686
+                "sector_demand": -0.023930736944835475,
+                "property_starts_cumulative_yoy": 0.026679018026011393,
+                "manufacturing_production": -0.05051637206217376
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.8,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "construction_employment": {
@@ -1473,7 +1473,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-08-01",
           "input": {
-            "manufacturing_employment": 49.5,
+            "manufacturing_employment": 47.9,
             "nonmanufacturing_employment": 45.6,
             "construction_employment": 43.6,
             "services_employment": 45.9,
@@ -1489,15 +1489,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.311927697612291,
-              "intercept": -0.015532531335882747,
+              "estimate": 5.309074013477177,
+              "intercept": -0.0212863414485883,
               "coefficients": {
-                "sector_demand": -0.05029195554175565
+                "sector_demand": -0.02739876830352845
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "nonmanufacturing_employment": {
@@ -1509,15 +1509,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.319612946241715,
-              "intercept": -0.016841690185499983,
+              "estimate": 5.314052422851883,
+              "intercept": -0.02091520163268068,
               "coefficients": {
-                "sector_demand": -0.047561926690951065
+                "sector_demand": -0.03064153436430215
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "construction_employment": {
@@ -1534,16 +1534,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.380941041708406,
-              "intercept": -0.013976533493825206,
+              "estimate": 5.3847845481568894,
+              "intercept": -0.01714783781271865,
               "coefficients": {
-                "sector_demand": -0.0591502673956925,
-                "property_starts_cumulative_yoy": 0.02284726260863639
+                "sector_demand": -0.04406727784138755,
+                "property_starts_cumulative_yoy": 0.02379775261392474
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "construction_employment": {
@@ -1565,17 +1565,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.376769695672266,
-              "intercept": -0.00863228179850448,
+              "estimate": 5.3844879597732875,
+              "intercept": -0.005720823291011461,
               "coefficients": {
-                "sector_demand": -0.03960573379123503,
-                "property_starts_cumulative_yoy": 0.024909347990944505,
-                "manufacturing_production": -0.030814066568626
+                "sector_demand": -0.024631367845823093,
+                "property_starts_cumulative_yoy": 0.027886921627419257,
+                "manufacturing_production": -0.04926849144993764
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "construction_employment": {
@@ -1613,7 +1613,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-09-01",
           "input": {
-            "manufacturing_employment": 48.8,
+            "manufacturing_employment": 48.3,
             "nonmanufacturing_employment": 45.2,
             "construction_employment": 39.9,
             "services_employment": 46.1,
@@ -1629,15 +1629,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.13415149671806,
-              "intercept": -0.01761741826950479,
+              "estimate": 5.072712726978087,
+              "intercept": -0.026093814610658825,
               "coefficients": {
-                "sector_demand": -0.04811356598721907
+                "sector_demand": -0.02477190016737944
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "nonmanufacturing_employment": {
@@ -1649,15 +1649,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.128243116930675,
-              "intercept": -0.019656036576884625,
+              "estimate": 5.083491801343978,
+              "intercept": -0.025506569668021263,
               "coefficients": {
-                "sector_demand": -0.04449691907620639
+                "sector_demand": -0.027515781278680776
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "construction_employment": {
@@ -1674,16 +1674,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.169761639597758,
-              "intercept": -0.019160057807317506,
+              "estimate": 5.119084078762155,
+              "intercept": -0.02499886013326564,
               "coefficients": {
-                "sector_demand": -0.05205025944976763,
-                "property_starts_cumulative_yoy": 0.017211246187666646
+                "sector_demand": -0.03562939817446974,
+                "property_starts_cumulative_yoy": 0.016970296053669096
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "construction_employment": {
@@ -1705,17 +1705,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.181479058511156,
-              "intercept": -0.013284642263786853,
+              "estimate": 5.169304418252624,
+              "intercept": -0.012183743201761413,
               "coefficients": {
-                "sector_demand": -0.03126068703976589,
-                "property_starts_cumulative_yoy": 0.01972871945501526,
-                "manufacturing_production": -0.031552573505137314
+                "sector_demand": -0.016156085128025823,
+                "property_starts_cumulative_yoy": 0.021469237741499,
+                "manufacturing_production": -0.047410534402380806
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "construction_employment": {
@@ -1753,7 +1753,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-11-01",
           "input": {
-            "manufacturing_employment": 49.2,
+            "manufacturing_employment": 48.4,
             "nonmanufacturing_employment": 45.3,
             "construction_employment": 41.8,
             "services_employment": 45.9,
@@ -1769,15 +1769,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.118417862993045,
-              "intercept": -0.014529721166442123,
+              "estimate": 5.063125234568445,
+              "intercept": -0.023263009213905526,
               "coefficients": {
-                "sector_demand": -0.05039882123596176
+                "sector_demand": -0.025225987210359894
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 28
                 },
                 "nonmanufacturing_employment": {
@@ -1789,15 +1789,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.119879550117593,
-              "intercept": -0.019015269316422397,
+              "estimate": 5.078653173676831,
+              "intercept": -0.02383770473147674,
               "coefficients": {
-                "sector_demand": -0.043913247145838115
+                "sector_demand": -0.02762538136388053
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 28
                 },
                 "construction_employment": {
@@ -1814,16 +1814,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.145448154634706,
-              "intercept": -0.019116213654925523,
+              "estimate": 5.1011550367878735,
+              "intercept": -0.02361613895297638,
               "coefficients": {
-                "sector_demand": -0.04973659703237896,
-                "property_starts_cumulative_yoy": 0.0152053189762332
+                "sector_demand": -0.034823137270045976,
+                "property_starts_cumulative_yoy": 0.016035284408468665
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 28
                 },
                 "construction_employment": {
@@ -1845,17 +1845,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.151492970586421,
-              "intercept": -0.014632340185166959,
+              "estimate": 5.138162986283895,
+              "intercept": -0.013869049141100511,
               "coefficients": {
-                "sector_demand": -0.029099637361127348,
-                "property_starts_cumulative_yoy": 0.01763028018317846,
-                "manufacturing_production": -0.030705150624404712
+                "sector_demand": -0.015714936985234275,
+                "property_starts_cumulative_yoy": 0.019648719620467343,
+                "manufacturing_production": -0.04468059371682248
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 28
                 },
                 "construction_employment": {
@@ -1893,7 +1893,7 @@
           "training_first": "2023-03-01",
           "training_last": "2025-12-01",
           "input": {
-            "manufacturing_employment": 48.6,
+            "manufacturing_employment": 48,
             "nonmanufacturing_employment": 46,
             "construction_employment": 42.5,
             "services_employment": 46.6,
@@ -1909,15 +1909,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.31755638184151,
-              "intercept": -0.010571219530651332,
+              "estimate": 5.290457051183853,
+              "intercept": -0.020293205358124025,
               "coefficients": {
-                "sector_demand": -0.04670621960968997
+                "sector_demand": -0.02479295832087538
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "nonmanufacturing_employment": {
@@ -1929,15 +1929,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.3037543289789,
-              "intercept": -0.017053670901605186,
+              "estimate": 5.288722344287428,
+              "intercept": -0.021910367189268327,
               "coefficients": {
-                "sector_demand": -0.041573182015800764
+                "sector_demand": -0.027396845689022124
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "construction_employment": {
@@ -1954,16 +1954,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.305287187863622,
-              "intercept": -0.017150553194461772,
+              "estimate": 5.290899370756928,
+              "intercept": -0.0215411902583215,
               "coefficients": {
-                "sector_demand": -0.0461755685648054,
-                "property_starts_cumulative_yoy": 0.013986122703006509
+                "sector_demand": -0.0339797136147044,
+                "property_starts_cumulative_yoy": 0.015504210128205213
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "construction_employment": {
@@ -1985,17 +1985,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.322183129103404,
-              "intercept": -0.014291315040136733,
+              "estimate": 5.326255609156856,
+              "intercept": -0.013973326338537064,
               "coefficients": {
-                "sector_demand": -0.027280981840738544,
-                "property_starts_cumulative_yoy": 0.016410803232384853,
-                "manufacturing_production": -0.029170825388699834
+                "sector_demand": -0.01545012824058397,
+                "property_starts_cumulative_yoy": 0.018899278844677313,
+                "manufacturing_production": -0.043419511260641724
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "construction_employment": {
@@ -2033,7 +2033,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-03-01",
           "input": {
-            "manufacturing_employment": 51.6,
+            "manufacturing_employment": 48.6,
             "nonmanufacturing_employment": 45.2,
             "construction_employment": 39.1,
             "services_employment": 46.2,
@@ -2049,15 +2049,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.364608252404221,
-              "intercept": -0.005189544379619149,
+              "estimate": 5.353757815543463,
+              "intercept": -0.014634854601673953,
               "coefficients": {
-                "sector_demand": -0.048509268695636446
+                "sector_demand": -0.025923121453475563
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "nonmanufacturing_employment": {
@@ -2069,15 +2069,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.388594870813816,
-              "intercept": -0.012527112561423344,
+              "estimate": 5.373117958660634,
+              "intercept": -0.01686781418957561,
               "coefficients": {
-                "sector_demand": -0.040637364360757704
+                "sector_demand": -0.02705327172389372
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -2094,16 +2094,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.406900995440216,
-              "intercept": -0.012932656916978615,
+              "estimate": 5.391861558899022,
+              "intercept": -0.016789514457365266,
               "coefficients": {
-                "sector_demand": -0.04469271560459284,
-                "property_starts_cumulative_yoy": 0.013537269041291732
+                "sector_demand": -0.03288450444397882,
+                "property_starts_cumulative_yoy": 0.015156037922460317
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -2125,17 +2125,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.398310264802261,
-              "intercept": -0.009410932116820574,
+              "estimate": 5.391194003418499,
+              "intercept": -0.009170389912205052,
               "coefficients": {
-                "sector_demand": -0.022453870986296292,
-                "property_starts_cumulative_yoy": 0.016774590430970945,
-                "manufacturing_production": -0.034553902290155314
+                "sector_demand": -0.013840562932230144,
+                "property_starts_cumulative_yoy": 0.01890063849239948,
+                "manufacturing_production": -0.04437993448007415
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.9636900000000032,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -2173,7 +2173,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-04-01",
           "input": {
-            "manufacturing_employment": 50.6,
+            "manufacturing_employment": 48.8,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 39.6,
             "services_employment": 46.5,
@@ -2189,15 +2189,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.1795819875277225,
-              "intercept": -0.008428244280347219,
+              "estimate": 5.126604784804865,
+              "intercept": -0.017226357577176714,
               "coefficients": {
-                "sector_demand": -0.0481673079675439
+                "sector_demand": -0.027008415666287814
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "nonmanufacturing_employment": {
@@ -2209,15 +2209,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.183612625106764,
-              "intercept": -0.016340700822625395,
+              "estimate": 5.143823115989251,
+              "intercept": -0.020336459926224452,
               "coefficients": {
-                "sector_demand": -0.043595355565279575
+                "sector_demand": -0.029339454891377594
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "construction_employment": {
@@ -2234,16 +2234,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.188307648692834,
-              "intercept": -0.0166042742694349,
+              "estimate": 5.143566864675105,
+              "intercept": -0.02002583828186539,
               "coefficients": {
-                "sector_demand": -0.04711664024866206,
-                "property_starts_cumulative_yoy": 0.01030008742240003
+                "sector_demand": -0.03469442598117202,
+                "property_starts_cumulative_yoy": 0.012401202508974968
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "construction_employment": {
@@ -2265,17 +2265,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.1733519590835675,
-              "intercept": -0.015444615103138916,
+              "estimate": 5.153000770395141,
+              "intercept": -0.015410711324771807,
               "coefficients": {
-                "sector_demand": -0.021656633223581488,
-                "property_starts_cumulative_yoy": 0.013612763496443381,
-                "manufacturing_production": -0.03757032285708291
+                "sector_demand": -0.014362672209210213,
+                "property_starts_cumulative_yoy": 0.015903966802996956,
+                "manufacturing_production": -0.04597245466652276
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 1.0378200000000042,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "construction_employment": {
@@ -2313,7 +2313,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-05-01",
           "input": {
-            "manufacturing_employment": 49.9,
+            "manufacturing_employment": 48.6,
             "nonmanufacturing_employment": 45.6,
             "construction_employment": 41.4,
             "services_employment": 46.4,
@@ -2329,15 +2329,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.089779802956655,
-              "intercept": -0.00895305983906066,
+              "estimate": 5.040463022081008,
+              "intercept": -0.016242109135549916,
               "coefficients": {
-                "sector_demand": -0.04884509809584176
+                "sector_demand": -0.028286665829095704
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000084,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "nonmanufacturing_employment": {
@@ -2349,15 +2349,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.087649824725874,
-              "intercept": -0.019659165384435188,
+              "estimate": 5.055296242902292,
+              "intercept": -0.021710347375707612,
               "coefficients": {
-                "sector_demand": -0.03969753385681809
+                "sector_demand": -0.02807594668520385
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000084,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "construction_employment": {
@@ -2374,16 +2374,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.089267008682766,
-              "intercept": -0.019678335076914584,
+              "estimate": 5.053959405106304,
+              "intercept": -0.021075326904062136,
               "coefficients": {
-                "sector_demand": -0.04233572085946456,
-                "property_starts_cumulative_yoy": 0.008529535841721282
+                "sector_demand": -0.032227623907041564,
+                "property_starts_cumulative_yoy": 0.010587605883131576
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000084,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "construction_employment": {
@@ -2405,17 +2405,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.07637196804576,
-              "intercept": -0.017352398115003387,
+              "estimate": 5.062301619600934,
+              "intercept": -0.016176881615494913,
               "coefficients": {
-                "sector_demand": -0.016903203831467026,
-                "property_starts_cumulative_yoy": 0.013105067933547375,
-                "manufacturing_production": -0.03721357556153619
+                "sector_demand": -0.013301292554766229,
+                "property_starts_cumulative_yoy": 0.015478161059758766,
+                "manufacturing_production": -0.04241896904239699
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.9636900000000084,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "construction_employment": {
@@ -2453,7 +2453,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-06-01",
           "input": {
-            "manufacturing_employment": 51.2,
+            "manufacturing_employment": 48.5,
             "nonmanufacturing_employment": 45.8,
             "construction_employment": 42.3,
             "services_employment": 46.4,
@@ -2469,15 +2469,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 4.949228083928242,
-              "intercept": -0.010841767921474364,
+              "estimate": 4.946605265484022,
+              "intercept": -0.015510007525339594,
               "coefficients": {
-                "sector_demand": -0.04440032823570803
+                "sector_demand": -0.02808394811816087
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "nonmanufacturing_employment": {
@@ -2489,15 +2489,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 4.964709000807344,
-              "intercept": -0.02379831116981491,
+              "estimate": 4.959496982157618,
+              "intercept": -0.02397981173298167,
               "coefficients": {
-                "sector_demand": -0.03501727927209236
+                "sector_demand": -0.026311920590967007
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "construction_employment": {
@@ -2514,16 +2514,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 4.962676971977295,
-              "intercept": -0.023705275629370387,
+              "estimate": 4.9563194564441355,
+              "intercept": -0.02330503178196174,
               "coefficients": {
-                "sector_demand": -0.03665357152242089,
-                "property_starts_cumulative_yoy": 0.006278445138430466
+                "sector_demand": -0.0291246699445261,
+                "property_starts_cumulative_yoy": 0.00824709796978937
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "construction_employment": {
@@ -2545,17 +2545,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 4.954911223678579,
-              "intercept": -0.0197255736093678,
+              "estimate": 4.951701261216076,
+              "intercept": -0.01783485238935771,
               "coefficients": {
-                "sector_demand": -0.011754778461032447,
-                "property_starts_cumulative_yoy": 0.012612212540332079,
-                "manufacturing_production": -0.03620552871538208
+                "sector_demand": -0.01139645570669696,
+                "property_starts_cumulative_yoy": 0.014789582101870646,
+                "manufacturing_production": -0.03867889524828863
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "construction_employment": {
@@ -2593,7 +2593,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-07-01",
           "input": {
-            "manufacturing_employment": 48.5,
+            "manufacturing_employment": 49,
             "nonmanufacturing_employment": 45.4,
             "construction_employment": 40.9,
             "services_employment": 46.2,
@@ -2609,15 +2609,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.228388884864508,
-              "intercept": -0.007105166080177919,
+              "estimate": 5.135497229418087,
+              "intercept": -0.012632417396388748,
               "coefficients": {
-                "sector_demand": -0.04643248229169794
+                "sector_demand": -0.030761194253145083
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
                   "n": 34
                 },
                 "nonmanufacturing_employment": {
@@ -2629,15 +2629,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.2159843742292376,
-              "intercept": -0.015850457786625215,
+              "estimate": 5.1583493630463115,
+              "intercept": -0.017771419926258733,
               "coefficients": {
-                "sector_demand": -0.0386168088654962
+                "sector_demand": -0.029502772637390956
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
                   "n": 34
                 },
                 "construction_employment": {
@@ -2654,16 +2654,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.214228970391017,
-              "intercept": -0.015845819403845076,
+              "estimate": 5.150711636744487,
+              "intercept": -0.017234732029019557,
               "coefficients": {
-                "sector_demand": -0.040664207267577114,
-                "property_starts_cumulative_yoy": 0.006738300828500042
+                "sector_demand": -0.03346959277958863,
+                "property_starts_cumulative_yoy": 0.009700766695725479
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
                   "n": 34
                 },
                 "construction_employment": {
@@ -2685,17 +2685,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.219435387609235,
-              "intercept": -0.014121590487455163,
+              "estimate": 5.198099833942881,
+              "intercept": -0.013533403747886082,
               "coefficients": {
-                "sector_demand": -0.014721558790787322,
-                "property_starts_cumulative_yoy": 0.011609406629545753,
-                "manufacturing_production": -0.03416058567586919
+                "sector_demand": -0.013139890684756959,
+                "property_starts_cumulative_yoy": 0.013698866879855541,
+                "manufacturing_production": -0.03655372704162486
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.11195,
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
                   "n": 34
                 },
                 "construction_employment": {
@@ -2733,7 +2733,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-08-01",
           "input": {
-            "manufacturing_employment": 50.6,
+            "manufacturing_employment": 48.7,
             "nonmanufacturing_employment": 45.4,
             "construction_employment": 43,
             "services_employment": 45.8,
@@ -2749,15 +2749,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.286051286504497,
-              "intercept": -0.0017811780522569431,
+              "estimate": 5.269363341170746,
+              "intercept": -0.011693857169353856,
               "coefficients": {
-                "sector_demand": -0.04735391862641293
+                "sector_demand": -0.030637742990148396
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 35
                 },
                 "nonmanufacturing_employment": {
@@ -2769,15 +2769,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.2993271414047145,
-              "intercept": -0.008467462700955813,
+              "estimate": 5.283914435407499,
+              "intercept": -0.014131702225600461,
               "coefficients": {
-                "sector_demand": -0.043465411520310936
+                "sector_demand": -0.03173881212966129
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 35
                 },
                 "construction_employment": {
@@ -2794,16 +2794,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.2921371087603095,
-              "intercept": -0.008487660955781236,
+              "estimate": 5.274403543495205,
+              "intercept": -0.013788202119049119,
               "coefficients": {
-                "sector_demand": -0.046149855036845815,
-                "property_starts_cumulative_yoy": 0.008192684904207905
+                "sector_demand": -0.036399111057180286,
+                "property_starts_cumulative_yoy": 0.01024456106826754
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 35
                 },
                 "construction_employment": {
@@ -2825,17 +2825,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.294990044455701,
-              "intercept": -0.008537632709922603,
+              "estimate": 5.290236915454833,
+              "intercept": -0.009756778304881149,
               "coefficients": {
-                "sector_demand": -0.019406275287764577,
-                "property_starts_cumulative_yoy": 0.011571470959925338,
-                "manufacturing_production": -0.03218513188375002
+                "sector_demand": -0.012157209092725937,
+                "property_starts_cumulative_yoy": 0.013216248897218738,
+                "manufacturing_production": -0.03879931692464934
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.6,
-                  "scale": 1.0378200000000042,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 35
                 },
                 "construction_employment": {
@@ -2873,7 +2873,7 @@
           "training_first": "2023-03-01",
           "training_last": "2026-09-01",
           "input": {
-            "manufacturing_employment": 50.5,
+            "manufacturing_employment": 48.4,
             "nonmanufacturing_employment": 45.9,
             "construction_employment": 44.3,
             "services_employment": 46.2,
@@ -2889,15 +2889,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.174339427665205,
-              "intercept": -0.00715484521237196,
+              "estimate": 5.174636283294074,
+              "intercept": -0.013549512002054067,
               "coefficients": {
-                "sector_demand": -0.04643115405365367
+                "sector_demand": -0.029642021359010548
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.186080000000001,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 36
                 },
                 "nonmanufacturing_employment": {
@@ -2909,15 +2909,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.180900499397284,
-              "intercept": -0.013979185205506253,
+              "estimate": 5.179346912319545,
+              "intercept": -0.016889894998675728,
               "coefficients": {
-                "sector_demand": -0.04251172580426622
+                "sector_demand": -0.03124413303203714
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.186080000000001,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 36
                 },
                 "construction_employment": {
@@ -2934,16 +2934,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.171754834295933,
-              "intercept": -0.014119137973987457,
+              "estimate": 5.168278623051805,
+              "intercept": -0.01653440650405234,
               "coefficients": {
-                "sector_demand": -0.04562849177941025,
-                "property_starts_cumulative_yoy": 0.008991294528437173
+                "sector_demand": -0.036400751370760855,
+                "property_starts_cumulative_yoy": 0.011254534415825891
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.186080000000001,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 36
                 },
                 "construction_employment": {
@@ -2965,17 +2965,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.148527529012335,
-              "intercept": -0.012895826080790197,
+              "estimate": 5.143711470889568,
+              "intercept": -0.01298337383218209,
               "coefficients": {
-                "sector_demand": -0.019147494593178067,
-                "property_starts_cumulative_yoy": 0.012149413922037392,
-                "manufacturing_production": -0.030404156412087324
+                "sector_demand": -0.01374196572642075,
+                "property_starts_cumulative_yoy": 0.013850485963212778,
+                "manufacturing_production": -0.03503332818061516
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.7,
-                  "scale": 1.186080000000001,
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
                   "n": 36
                 },
                 "construction_employment": {
@@ -3022,12 +3022,12 @@
           "model": "M0",
           "status": "exploratory",
           "mae_improvement_vs_persistence": 0,
-          "mae_improvement_vs_pmi": -0.039705319791481175,
+          "mae_improvement_vs_pmi": -0.0028527692573154795,
           "paired_mae_vs_pmi": {
-            "difference": 0.0038189012824753356,
+            "difference": 0.00028446541155071145,
             "interval": [
-              -0.008514490821137779,
-              0.01615229338608845
+              -0.018734923102081438,
+              0.01930385392518286
             ]
           },
           "halves": [
@@ -3055,13 +3055,13 @@
           "n": 19,
           "first": "2024-11-01",
           "last": "2026-10-01",
-          "mae": 0.09618109871752469,
-          "rmse": 0.11510651170409404,
-          "direction_accuracy": 0.5263157894736842,
-          "correlation": 0.5555883438527485,
+          "mae": 0.09971553458844931,
+          "rmse": 0.11795195054885352,
+          "direction_accuracy": 0.42105263157894735,
+          "correlation": 0.5480691175278981,
           "model": "M1",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.03818901282475329,
+          "mae_improvement_vs_persistence": 0.0028446541155070504,
           "mae_improvement_vs_pmi": 0,
           "paired_mae_vs_pmi": {
             "difference": 0,
@@ -3075,19 +3075,19 @@
               "n": 10,
               "first": "2024-11-01",
               "last": "2025-11-01",
-              "mae": 0.09098356062158822,
-              "rmse": 0.1105301050444753,
+              "mae": 0.09654546909407875,
+              "rmse": 0.11105977971494695,
               "direction_accuracy": 0.3,
-              "correlation": 0.5684984538301647
+              "correlation": 0.5954950585128749
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.10195614104634299,
-              "rmse": 0.1199868652467069,
-              "direction_accuracy": 0.7777777777777778,
-              "correlation": 0.4805588105058655
+              "mae": 0.10323782958219437,
+              "rmse": 0.12516559849698633,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": 0.4620080310964831
             }
           ]
         },
@@ -3095,19 +3095,19 @@
           "n": 19,
           "first": "2024-11-01",
           "last": "2026-10-01",
-          "mae": 0.09949566161197182,
-          "rmse": 0.11699560728962963,
-          "direction_accuracy": 0.5263157894736842,
-          "correlation": 0.5467185804055974,
+          "mae": 0.09993352315228379,
+          "rmse": 0.11726971566384888,
+          "direction_accuracy": 0.42105263157894735,
+          "correlation": 0.5474903129622767,
           "model": "M2",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.005043383880282026,
-          "mae_improvement_vs_pmi": -0.034461686741401376,
+          "mae_improvement_vs_persistence": 0.0006647684771622364,
+          "mae_improvement_vs_pmi": -0.0021861043490782883,
           "paired_mae_vs_pmi": {
-            "difference": 0.0033145628944471397,
+            "difference": 0.0002179885638344814,
             "interval": [
-              -0.0009235395507919998,
-              0.007552665339686279
+              -0.00488579503765734,
+              0.005321772165326303
             ]
           },
           "halves": [
@@ -3115,19 +3115,19 @@
               "n": 10,
               "first": "2024-11-01",
               "last": "2025-11-01",
-              "mae": 0.09149007630768988,
-              "rmse": 0.11015453010523055,
+              "mae": 0.09484601377823587,
+              "rmse": 0.11057169496789702,
               "direction_accuracy": 0.3,
-              "correlation": 0.5802815182307933
+              "correlation": 0.5952388023522411
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.1083907563945073,
-              "rmse": 0.12415548734876052,
-              "direction_accuracy": 0.7777777777777778,
-              "correlation": 0.44794850219614163
+              "mae": 0.10558631134567037,
+              "rmse": 0.12428933124187945,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": 0.4493463200897398
             }
           ]
         },
@@ -3135,19 +3135,19 @@
           "n": 19,
           "first": "2024-11-01",
           "last": "2026-10-01",
-          "mae": 0.09845455236904097,
-          "rmse": 0.11633417476430694,
-          "direction_accuracy": 0.5263157894736842,
-          "correlation": 0.566659264190887,
+          "mae": 0.09443340597318449,
+          "rmse": 0.11540002077464746,
+          "direction_accuracy": 0.47368421052631576,
+          "correlation": 0.5667590393752128,
           "model": "M3",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.015454476309590515,
-          "mae_improvement_vs_pmi": -0.023637218557808426,
+          "mae_improvement_vs_persistence": 0.0556659402681553,
+          "mae_improvement_vs_pmi": 0.052971973093916325,
           "paired_mae_vs_pmi": {
-            "difference": 0.0022734536515162866,
+            "difference": -0.005282128615264821,
             "interval": [
-              -0.01224392237792654,
-              0.016790829680959112
+              -0.016853595573972716,
+              0.006289338343443074
             ]
           },
           "halves": [
@@ -3155,19 +3155,19 @@
               "n": 10,
               "first": "2024-11-01",
               "last": "2025-11-01",
-              "mae": 0.08590138747369477,
-              "rmse": 0.1049815978277613,
+              "mae": 0.08589401454207408,
+              "rmse": 0.10374787826644155,
               "direction_accuracy": 0.4,
-              "correlation": 0.658138489537834
+              "correlation": 0.6771810714074106
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.11240251336387007,
-              "rmse": 0.12777054317062797,
-              "direction_accuracy": 0.6666666666666666,
-              "correlation": 0.428660198412228
+              "mae": 0.10392161867441826,
+              "rmse": 0.1271000955734882,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": 0.43437118025126864
             }
           ]
         },
@@ -3175,19 +3175,19 @@
           "n": 19,
           "first": "2024-11-01",
           "last": "2026-10-01",
-          "mae": 0.09737175150554762,
-          "rmse": 0.1161425958922186,
-          "direction_accuracy": 0.5789473684210527,
-          "correlation": 0.587799340816912,
+          "mae": 0.09409329607605087,
+          "rmse": 0.11587952329188433,
+          "direction_accuracy": 0.5263157894736842,
+          "correlation": 0.5938725576253487,
           "model": "M4",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.0262824849445239,
-          "mae_improvement_vs_pmi": -0.012379280377320168,
+          "mae_improvement_vs_persistence": 0.059067039239491526,
+          "mae_improvement_vs_pmi": 0.05638277461583907,
           "paired_mae_vs_pmi": {
-            "difference": 0.0011906527880229476,
+            "difference": -0.005622238512398444,
             "interval": [
-              -0.013847566562146772,
-              0.016228872138192667
+              -0.023172951363595103,
+              0.011928474338798213
             ]
           },
           "halves": [
@@ -3195,19 +3195,19 @@
               "n": 10,
               "first": "2024-11-01",
               "last": "2025-11-01",
-              "mae": 0.09035482830105765,
-              "rmse": 0.10913689312897876,
+              "mae": 0.08852215637179092,
+              "rmse": 0.11086187090832582,
               "direction_accuracy": 0.4,
-              "correlation": 0.6456492782126776
+              "correlation": 0.6428094694147642
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.10516833284386982,
-              "rmse": 0.12346134555336176,
-              "direction_accuracy": 0.7777777777777778,
-              "correlation": 0.48340537790708077
+              "mae": 0.10028345130300635,
+              "rmse": 0.12121132612819,
+              "direction_accuracy": 0.6666666666666666,
+              "correlation": 0.5036057512344821
             }
           ]
         }
@@ -3225,7 +3225,7 @@
           "training_first": "2023-04-01",
           "training_last": "2024-12-01",
           "input": {
-            "manufacturing_employment": 49.2,
+            "manufacturing_employment": 48.1,
             "nonmanufacturing_employment": 46.7,
             "construction_employment": 48.7,
             "services_employment": 46.3,
@@ -3241,15 +3241,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.086946993586071,
-              "intercept": -0.024533813713704663,
+              "estimate": 5.059955414961661,
+              "intercept": -0.03734162063733919,
               "coefficients": {
-                "sector_demand": -0.10212866941589327
+                "sector_demand": -0.0480889802510518
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "nonmanufacturing_employment": {
@@ -3261,15 +3261,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.083265790180677,
-              "intercept": -0.030531404747544656,
+              "estimate": 5.063600788807573,
+              "intercept": -0.03848792083875018,
               "coefficients": {
-                "sector_demand": -0.09031393888559171
+                "sector_demand": -0.05175947826167885
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "construction_employment": {
@@ -3286,16 +3286,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.087813615938639,
-              "intercept": -0.029522606400410274,
+              "estimate": 5.072678927059087,
+              "intercept": -0.03395637587079431,
               "coefficients": {
-                "sector_demand": -0.09924179871370714,
-                "property_starts_cumulative_yoy": 0.017736619678091932
+                "sector_demand": -0.07544669046138526,
+                "property_starts_cumulative_yoy": 0.02927977561478163
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "construction_employment": {
@@ -3317,17 +3317,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.160841658618938,
-              "intercept": -0.016685893519193383,
+              "estimate": 5.181060374953025,
+              "intercept": -0.010015766992434866,
               "coefficients": {
-                "sector_demand": -0.05429278062211165,
-                "property_starts_cumulative_yoy": 0.013945895719955262,
-                "manufacturing_production": -0.07280701716791749
+                "sector_demand": -0.05259114973758646,
+                "property_starts_cumulative_yoy": 0.025887390149943495,
+                "manufacturing_production": -0.09249178966918495
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 19
                 },
                 "construction_employment": {
@@ -3365,7 +3365,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-02-01",
           "input": {
-            "manufacturing_employment": 51.8,
+            "manufacturing_employment": 48.2,
             "nonmanufacturing_employment": 45.8,
             "construction_employment": 41.4,
             "services_employment": 46.5,
@@ -3381,15 +3381,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.309687177202294,
-              "intercept": -0.012002818707160506,
+              "estimate": 5.388918835912805,
+              "intercept": -0.0221645951526067,
               "coefficients": {
-                "sector_demand": -0.09356238334879807
+                "sector_demand": -0.04694941399308176
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "nonmanufacturing_employment": {
@@ -3401,15 +3401,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.343035113147515,
-              "intercept": -0.013499651746071765,
+              "estimate": 5.395136426244877,
+              "intercept": -0.0218243722481381,
               "coefficients": {
-                "sector_demand": -0.10285304139198179
+                "sector_demand": -0.05793147508765977
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -3426,16 +3426,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.268496837364659,
-              "intercept": -0.012872960169646373,
+              "estimate": 5.276172952036225,
+              "intercept": -0.017316364994412484,
               "coefficients": {
-                "sector_demand": -0.11090299548318565,
-                "property_starts_cumulative_yoy": 0.01745558740930009
+                "sector_demand": -0.08627872561618881,
+                "property_starts_cumulative_yoy": 0.03205180686011509
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -3457,17 +3457,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.200964499954809,
-              "intercept": 0.0007104780963484436,
+              "estimate": 5.164340035009827,
+              "intercept": 0.007315043732223504,
               "coefficients": {
-                "sector_demand": -0.05245157359963548,
-                "property_starts_cumulative_yoy": 0.013004165098886921,
-                "manufacturing_production": -0.09463725726418276
+                "sector_demand": -0.05696111097549009,
+                "property_starts_cumulative_yoy": 0.026542909903383528,
+                "manufacturing_production": -0.11477533894521777
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -3505,7 +3505,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-02-01",
           "input": {
-            "manufacturing_employment": 49.2,
+            "manufacturing_employment": 47.9,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 37.8,
             "services_employment": 46.8,
@@ -3521,15 +3521,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.277781178656727,
-              "intercept": -0.012002818707160506,
+              "estimate": 5.24591933853492,
+              "intercept": -0.0221645951526067,
               "coefficients": {
-                "sector_demand": -0.09356238334879807
+                "sector_demand": -0.04694941399308176
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "nonmanufacturing_employment": {
@@ -3541,15 +3541,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.264548340178999,
-              "intercept": -0.013499651746071765,
+              "estimate": 5.241080867732282,
+              "intercept": -0.0218243722481381,
               "coefficients": {
-                "sector_demand": -0.10285304139198179
+                "sector_demand": -0.05793147508765977
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -3566,16 +3566,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.257827999972605,
-              "intercept": -0.012872960169646373,
+              "estimate": 5.251662881364596,
+              "intercept": -0.017316364994412484,
               "coefficients": {
-                "sector_demand": -0.11090299548318565,
-                "property_starts_cumulative_yoy": 0.01745558740930009
+                "sector_demand": -0.08627872561618881,
+                "property_starts_cumulative_yoy": 0.03205180686011509
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -3597,17 +3597,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.304958713698161,
-              "intercept": 0.0007104780963484436,
+              "estimate": 5.339023486424288,
+              "intercept": 0.007315043732223504,
               "coefficients": {
-                "sector_demand": -0.05245157359963548,
-                "property_starts_cumulative_yoy": 0.013004165098886921,
-                "manufacturing_production": -0.09463725726418276
+                "sector_demand": -0.05696111097549009,
+                "property_starts_cumulative_yoy": 0.026542909903383528,
+                "manufacturing_production": -0.11477533894521777
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 20
                 },
                 "construction_employment": {
@@ -3645,7 +3645,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-04-01",
           "input": {
-            "manufacturing_employment": 49.8,
+            "manufacturing_employment": 48.1,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 39.5,
             "services_employment": 46.6,
@@ -3661,15 +3661,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.1343949511169615,
-              "intercept": -0.015891004312416322,
+              "estimate": 5.0950667045261,
+              "intercept": -0.034151225962788724,
               "coefficients": {
-                "sector_demand": -0.1118309362793942
+                "sector_demand": -0.04725654953762837
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "nonmanufacturing_employment": {
@@ -3681,15 +3681,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.121236419460044,
-              "intercept": -0.024447994039162424,
+              "estimate": 5.093629680034034,
+              "intercept": -0.03564251290902233,
               "coefficients": {
-                "sector_demand": -0.09923483306040028
+                "sector_demand": -0.05110530944326539
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "construction_employment": {
@@ -3706,16 +3706,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.123578058651822,
-              "intercept": -0.01792690768211812,
+              "estimate": 5.113074778913972,
+              "intercept": -0.021785927454966842,
               "coefficients": {
-                "sector_demand": -0.11260201735751556,
-                "property_starts_cumulative_yoy": 0.02808681717201431
+                "sector_demand": -0.08822689535731115,
+                "property_starts_cumulative_yoy": 0.04260365348360843
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "construction_employment": {
@@ -3737,17 +3737,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.127331422466279,
-              "intercept": -0.00491738443707565,
+              "estimate": 5.140453866320008,
+              "intercept": 0.0021132688338446476,
               "coefficients": {
-                "sector_demand": -0.05309903386318732,
-                "property_starts_cumulative_yoy": 0.019217113828540033,
-                "manufacturing_production": -0.1102597274353238
+                "sector_demand": -0.05639770420047495,
+                "property_starts_cumulative_yoy": 0.03094506191219276,
+                "manufacturing_production": -0.1291480301232976
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.889560000000002,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 21
                 },
                 "construction_employment": {
@@ -3785,7 +3785,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-05-01",
           "input": {
-            "manufacturing_employment": 50.2,
+            "manufacturing_employment": 47.9,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 39.9,
             "services_employment": 46.4,
@@ -3801,15 +3801,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 4.984269414323466,
-              "intercept": -0.02642908929848079,
+              "estimate": 5.003040057331477,
+              "intercept": -0.04569431740569038,
               "coefficients": {
-                "sector_demand": -0.10620376636366931
+                "sector_demand": -0.04046200703178179
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 22
                 },
                 "nonmanufacturing_employment": {
@@ -3821,15 +3821,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.0009529198599365,
-              "intercept": -0.03384860527233262,
+              "estimate": 5.002331365319877,
+              "intercept": -0.046005331025201865,
               "coefficients": {
-                "sector_demand": -0.0905515457414222
+                "sector_demand": -0.04315250769965583
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 22
                 },
                 "construction_employment": {
@@ -3846,16 +3846,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.019596847210775,
-              "intercept": -0.028517095993765004,
+              "estimate": 5.0647191403466065,
+              "intercept": -0.035366629392007604,
               "coefficients": {
-                "sector_demand": -0.102738612679704,
-                "property_starts_cumulative_yoy": 0.02814402136277046
+                "sector_demand": -0.07807227772441927,
+                "property_starts_cumulative_yoy": 0.041209113614399766
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 22
                 },
                 "construction_employment": {
@@ -3877,17 +3877,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 4.998400524535653,
-              "intercept": -0.018582923053925678,
+              "estimate": 5.034396983832049,
+              "intercept": -0.015157678589237257,
               "coefficients": {
-                "sector_demand": -0.051579768759538416,
-                "property_starts_cumulative_yoy": 0.021074599579824344,
-                "manufacturing_production": -0.09653086964569796
+                "sector_demand": -0.04627191902683093,
+                "property_starts_cumulative_yoy": 0.030059242627121965,
+                "manufacturing_production": -0.11926590586897087
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.815430000000001,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 22
                 },
                 "construction_employment": {
@@ -3925,7 +3925,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-06-01",
           "input": {
-            "manufacturing_employment": 49.4,
+            "manufacturing_employment": 48,
             "nonmanufacturing_employment": 45.6,
             "construction_employment": 40.9,
             "services_employment": 46.4,
@@ -3941,15 +3941,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.025192162414041,
-              "intercept": -0.027916379602763056,
+              "estimate": 4.982346687049123,
+              "intercept": -0.04864003448265221,
               "coefficients": {
-                "sector_demand": -0.10860513709532954
+                "sector_demand": -0.04083636741600888
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "nonmanufacturing_employment": {
@@ -3961,15 +3961,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.019764216053906,
-              "intercept": -0.034450811154870954,
+              "estimate": 4.984482608558001,
+              "intercept": -0.04833841400353808,
               "coefficients": {
-                "sector_demand": -0.09320779973310607
+                "sector_demand": -0.043099253986911626
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "construction_employment": {
@@ -3986,16 +3986,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.085920922139864,
-              "intercept": -0.030834343980416925,
+              "estimate": 5.113059764009316,
+              "intercept": -0.03897180016500171,
               "coefficients": {
-                "sector_demand": -0.10134061523030381,
-                "property_starts_cumulative_yoy": 0.025208440577713487
+                "sector_demand": -0.07818410493881771,
+                "property_starts_cumulative_yoy": 0.0403322413238285
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "construction_employment": {
@@ -4017,17 +4017,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.072242372726329,
-              "intercept": -0.02008947756739772,
+              "estimate": 5.105167265242559,
+              "intercept": -0.017128278762695286,
               "coefficients": {
-                "sector_demand": -0.05164542331486209,
-                "property_starts_cumulative_yoy": 0.01942101098735289,
-                "manufacturing_production": -0.0877417595618858
+                "sector_demand": -0.04537259710738545,
+                "property_starts_cumulative_yoy": 0.028502269898577584,
+                "manufacturing_production": -0.11060176706874411
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 23
                 },
                 "construction_employment": {
@@ -4065,7 +4065,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-07-01",
           "input": {
-            "manufacturing_employment": 49.5,
+            "manufacturing_employment": 47.9,
             "nonmanufacturing_employment": 45.6,
             "construction_employment": 43.6,
             "services_employment": 45.9,
@@ -4081,15 +4081,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.228828535427679,
-              "intercept": -0.02311945056781394,
+              "estimate": 5.214046951605985,
+              "intercept": -0.0384187594782007,
               "coefficients": {
-                "sector_demand": -0.11410086523987797
+                "sector_demand": -0.047623875461272995
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.8895599999999968,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "nonmanufacturing_employment": {
@@ -4101,15 +4101,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.247955979464777,
-              "intercept": -0.024180031101490175,
+              "estimate": 5.223395566881425,
+              "intercept": -0.03579463980477186,
               "coefficients": {
-                "sector_demand": -0.09233956954314461
+                "sector_demand": -0.04883163411188734
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.8895599999999968,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "construction_employment": {
@@ -4126,16 +4126,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.335697336562563,
-              "intercept": -0.01857248768517133,
+              "estimate": 5.376968830569515,
+              "intercept": -0.025297217423105416,
               "coefficients": {
-                "sector_demand": -0.10425361850795145,
-                "property_starts_cumulative_yoy": 0.029069543732934754
+                "sector_demand": -0.08013651761839177,
+                "property_starts_cumulative_yoy": 0.0419639744466836
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.8895599999999968,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "construction_employment": {
@@ -4157,17 +4157,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.2944997659360755,
-              "intercept": -0.010013995697963539,
+              "estimate": 5.342031826438211,
+              "intercept": -0.00704233856064871,
               "coefficients": {
-                "sector_demand": -0.057297182499857206,
-                "property_starts_cumulative_yoy": 0.022626737700094355,
-                "manufacturing_production": -0.08185712313936694
+                "sector_demand": -0.05290807019495247,
+                "property_starts_cumulative_yoy": 0.03240356426577607,
+                "manufacturing_production": -0.10044164803118477
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.8895599999999968,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 24
                 },
                 "construction_employment": {
@@ -4205,7 +4205,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-08-01",
           "input": {
-            "manufacturing_employment": 49.7,
+            "manufacturing_employment": 48.5,
             "nonmanufacturing_employment": 45,
             "construction_employment": 39.7,
             "services_employment": 45.9,
@@ -4221,15 +4221,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.363427719379278,
-              "intercept": -0.0027374315573854904,
+              "estimate": 5.241681826389013,
+              "intercept": -0.02452480228254454,
               "coefficients": {
-                "sector_demand": -0.11256969990997989
+                "sector_demand": -0.053956056357053236
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "nonmanufacturing_employment": {
@@ -4241,15 +4241,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.394718858272085,
-              "intercept": -0.002048346510252399,
+              "estimate": 5.291302541249092,
+              "intercept": -0.019495220312795145,
               "coefficients": {
-                "sector_demand": -0.09588144952668268
+                "sector_demand": -0.05402956935932827
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "construction_employment": {
@@ -4266,16 +4266,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.475890623018579,
-              "intercept": 0.00189154209748469,
+              "estimate": 5.410862439991098,
+              "intercept": -0.010396442767670017,
               "coefficients": {
-                "sector_demand": -0.10279026386803325,
-                "property_starts_cumulative_yoy": 0.030968373210220248
+                "sector_demand": -0.08184887141819419,
+                "property_starts_cumulative_yoy": 0.046237727657566216
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "construction_employment": {
@@ -4297,17 +4297,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.36087180306108,
-              "intercept": 0.01011516503452009,
+              "estimate": 5.320523044425369,
+              "intercept": 0.0112206663612879,
               "coefficients": {
-                "sector_demand": -0.059170617776035134,
-                "property_starts_cumulative_yoy": 0.02650048376483418,
-                "manufacturing_production": -0.06517825715864696
+                "sector_demand": -0.05638168182640677,
+                "property_starts_cumulative_yoy": 0.037704434596026765,
+                "manufacturing_production": -0.0825605359497278
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 25
                 },
                 "construction_employment": {
@@ -4345,7 +4345,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-09-01",
           "input": {
-            "manufacturing_employment": 48.8,
+            "manufacturing_employment": 48.3,
             "nonmanufacturing_employment": 45.2,
             "construction_employment": 39.9,
             "services_employment": 46.1,
@@ -4361,15 +4361,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.317672147996663,
-              "intercept": 0.003288030816188947,
+              "estimate": 5.17147220608549,
+              "intercept": -0.022163135509165693,
               "coefficients": {
-                "sector_demand": -0.11146490562651565
+                "sector_demand": -0.05284295828988754
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "nonmanufacturing_employment": {
@@ -4381,15 +4381,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.303445519900154,
-              "intercept": 0.003564543390871651,
+              "estimate": 5.196471969700947,
+              "intercept": -0.017116548543486362,
               "coefficients": {
-                "sector_demand": -0.09810917483903094
+                "sector_demand": -0.05357474698955098
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "construction_employment": {
@@ -4406,16 +4406,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.38164421699035,
-              "intercept": 0.004336101326889184,
+              "estimate": 5.30964382747155,
+              "intercept": -0.013050135392551065,
               "coefficients": {
-                "sector_demand": -0.10366176151237574,
-                "property_starts_cumulative_yoy": 0.028459167941834902
+                "sector_demand": -0.07615372453496798,
+                "property_starts_cumulative_yoy": 0.04099057214467653
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "construction_employment": {
@@ -4437,17 +4437,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.3993653923224185,
-              "intercept": 0.009746286039904732,
+              "estimate": 5.393770674321241,
+              "intercept": 0.008136536427131656,
               "coefficients": {
-                "sector_demand": -0.056017864995134815,
-                "property_starts_cumulative_yoy": 0.024333969170005937,
-                "manufacturing_production": -0.062393758389650264
+                "sector_demand": -0.04967762895574351,
+                "property_starts_cumulative_yoy": 0.033034786316888644,
+                "manufacturing_production": -0.07860210063090307
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 26
                 },
                 "construction_employment": {
@@ -4485,7 +4485,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-10-01",
           "input": {
-            "manufacturing_employment": 49.2,
+            "manufacturing_employment": 48.4,
             "nonmanufacturing_employment": 45.3,
             "construction_employment": 41.8,
             "services_employment": 45.9,
@@ -4501,15 +4501,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.165448613623265,
-              "intercept": -0.0008306141183090018,
+              "estimate": 5.045271782790011,
+              "intercept": -0.023079086708266153,
               "coefficients": {
-                "sector_demand": -0.10422107293145451
+                "sector_demand": -0.05474350102883224
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "nonmanufacturing_employment": {
@@ -4521,15 +4521,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.16358171977946,
-              "intercept": -0.0026859771146220054,
+              "estimate": 5.075482061135664,
+              "intercept": -0.01984464125774012,
               "coefficients": {
-                "sector_demand": -0.09151625701412641
+                "sector_demand": -0.05479917270399815
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "construction_employment": {
@@ -4546,16 +4546,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.20443455957851,
-              "intercept": -0.004033243689357771,
+              "estimate": 5.143410842007401,
+              "intercept": -0.01761651729671908,
               "coefficients": {
-                "sector_demand": -0.09474700324856662,
-                "property_starts_cumulative_yoy": 0.020857929665126555
+                "sector_demand": -0.07571532961829411,
+                "property_starts_cumulative_yoy": 0.035312599588130295
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "construction_employment": {
@@ -4577,17 +4577,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.229729510581827,
-              "intercept": 0.0035770413128819872,
+              "estimate": 5.2255085557981165,
+              "intercept": 0.005506096654038936,
               "coefficients": {
-                "sector_demand": -0.037350304248415865,
-                "property_starts_cumulative_yoy": 0.018855249002655596,
-                "manufacturing_production": -0.08182346601958347
+                "sector_demand": -0.04647635995782376,
+                "property_starts_cumulative_yoy": 0.02889533492205863,
+                "manufacturing_production": -0.08918162022742525
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 27
                 },
                 "construction_employment": {
@@ -4625,7 +4625,7 @@
           "training_first": "2023-04-01",
           "training_last": "2025-12-01",
           "input": {
-            "manufacturing_employment": 49.2,
+            "manufacturing_employment": 48.1,
             "nonmanufacturing_employment": 46.1,
             "construction_employment": 41.1,
             "services_employment": 47,
@@ -4641,15 +4641,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.111107672946296,
-              "intercept": 0.005646565207094036,
+              "estimate": 5.078978451917616,
+              "intercept": -0.013191873873226349,
               "coefficients": {
-                "sector_demand": -0.09446078056498501
+                "sector_demand": -0.05417194991831441
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "nonmanufacturing_employment": {
@@ -4661,15 +4661,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.081777361870132,
-              "intercept": -0.011451129272039277,
+              "estimate": 5.067331887511545,
+              "intercept": -0.020823511455593923,
               "coefficients": {
-                "sector_demand": -0.08436757500300197
+                "sector_demand": -0.055050165528962046
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "construction_employment": {
@@ -4686,16 +4686,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.096759100384261,
-              "intercept": -0.013202516648498142,
+              "estimate": 5.101354899805473,
+              "intercept": -0.020326127805463265,
               "coefficients": {
-                "sector_demand": -0.08552652730451803,
-                "property_starts_cumulative_yoy": 0.01343270040824653
+                "sector_demand": -0.07165743679417319,
+                "property_starts_cumulative_yoy": 0.029616869173567578
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "construction_employment": {
@@ -4717,17 +4717,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.11521164895308,
-              "intercept": -0.010436546966250342,
+              "estimate": 5.12576909282717,
+              "intercept": -0.006951671208483532,
               "coefficients": {
-                "sector_demand": -0.02990587638388622,
-                "property_starts_cumulative_yoy": 0.010916204130590532,
-                "manufacturing_production": -0.08524702736768898
+                "sector_demand": -0.04234513169008641,
+                "property_starts_cumulative_yoy": 0.021153415368957075,
+                "manufacturing_production": -0.09093934294839474
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 29
                 },
                 "construction_employment": {
@@ -4765,7 +4765,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-02-01",
           "input": {
-            "manufacturing_employment": 51.6,
+            "manufacturing_employment": 48.6,
             "nonmanufacturing_employment": 45.2,
             "construction_employment": 39.1,
             "services_employment": 46.2,
@@ -4781,15 +4781,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.196608006127494,
-              "intercept": 0.0066778126543464295,
+              "estimate": 5.220551795820974,
+              "intercept": -0.009118101736997904,
               "coefficients": {
-                "sector_demand": -0.09291080746148404
+                "sector_demand": -0.054221133137886734
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "nonmanufacturing_employment": {
@@ -4801,15 +4801,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.252655254679736,
-              "intercept": -0.001472218554313294,
+              "estimate": 5.254400325125526,
+              "intercept": -0.012112692313321419,
               "coefficients": {
-                "sector_demand": -0.08663068188532776
+                "sector_demand": -0.05539967965344753
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -4826,16 +4826,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.248827555763376,
-              "intercept": -0.0032310018494860343,
+              "estimate": 5.2414666070442415,
+              "intercept": -0.011118987598722284,
               "coefficients": {
-                "sector_demand": -0.08807677869742059,
-                "property_starts_cumulative_yoy": 0.014973744856474958
+                "sector_demand": -0.07369962219981818,
+                "property_starts_cumulative_yoy": 0.03292857607398498
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -4857,17 +4857,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.2355881655424215,
-              "intercept": 0.0008737644098954778,
+              "estimate": 5.224624482213738,
+              "intercept": 0.00512901283114528,
               "coefficients": {
-                "sector_demand": -0.02969762785965385,
-                "property_starts_cumulative_yoy": 0.013325912365237457,
-                "manufacturing_production": -0.07727830401462646
+                "sector_demand": -0.04366378764922111,
+                "property_starts_cumulative_yoy": 0.025035893117945275,
+                "manufacturing_production": -0.08291789728939926
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -4905,7 +4905,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-02-01",
           "input": {
-            "manufacturing_employment": 50.6,
+            "manufacturing_employment": 48.8,
             "nonmanufacturing_employment": 45.5,
             "construction_employment": 39.6,
             "services_employment": 46.5,
@@ -4921,15 +4921,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.351776814265041,
-              "intercept": 0.0066778126543464295,
+              "estimate": 5.275540530258078,
+              "intercept": -0.009118101736997904,
               "coefficients": {
-                "sector_demand": -0.09291080746148404
+                "sector_demand": -0.054221133137886734
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "nonmanufacturing_employment": {
@@ -4941,15 +4941,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.373267735771011,
-              "intercept": -0.001472218554313294,
+              "estimate": 5.314991863940755,
+              "intercept": -0.012112692313321419,
               "coefficients": {
-                "sector_demand": -0.08663068188532776
+                "sector_demand": -0.05539967965344753
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -4966,16 +4966,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.388028647684635,
-              "intercept": -0.0032310018494860343,
+              "estimate": 5.329161842036881,
+              "intercept": -0.011118987598722284,
               "coefficients": {
-                "sector_demand": -0.08807677869742059,
-                "property_starts_cumulative_yoy": 0.014973744856474958
+                "sector_demand": -0.07369962219981818,
+                "property_starts_cumulative_yoy": 0.03292857607398498
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -4997,17 +4997,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.351444816390358,
-              "intercept": 0.0008737644098954778,
+              "estimate": 5.316079310643918,
+              "intercept": 0.00512901283114528,
               "coefficients": {
-                "sector_demand": -0.02969762785965385,
-                "property_starts_cumulative_yoy": 0.013325912365237457,
-                "manufacturing_production": -0.07727830401462646
+                "sector_demand": -0.04366378764922111,
+                "property_starts_cumulative_yoy": 0.025035893117945275,
+                "manufacturing_production": -0.08291789728939926
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.6671699999999989,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 30
                 },
                 "construction_employment": {
@@ -5045,7 +5045,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-04-01",
           "input": {
-            "manufacturing_employment": 49.9,
+            "manufacturing_employment": 48.6,
             "nonmanufacturing_employment": 45.6,
             "construction_employment": 41.4,
             "services_employment": 46.4,
@@ -5061,15 +5061,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.198573017249178,
-              "intercept": 0.012756641716411013,
+              "estimate": 5.111610868905176,
+              "intercept": -0.005320182632008341,
               "coefficients": {
-                "sector_demand": -0.09012274986479923
+                "sector_demand": -0.05278200985327405
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "nonmanufacturing_employment": {
@@ -5081,15 +5081,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.19739748379111,
-              "intercept": -0.0032414756033251092,
+              "estimate": 5.135015951133801,
+              "intercept": -0.01295214802978669,
               "coefficients": {
-                "sector_demand": -0.08525890783696549
+                "sector_demand": -0.055542597249647094
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "construction_employment": {
@@ -5106,16 +5106,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.202750836569136,
-              "intercept": -0.005883504154477259,
+              "estimate": 5.134046109371376,
+              "intercept": -0.01277011559342026,
               "coefficients": {
-                "sector_demand": -0.08656221534684658,
-                "property_starts_cumulative_yoy": 0.016575259629719053
+                "sector_demand": -0.0738310372933315,
+                "property_starts_cumulative_yoy": 0.033169979478514515
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "construction_employment": {
@@ -5137,17 +5137,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.171860237189976,
-              "intercept": -0.004664612007019689,
+              "estimate": 5.139127865504296,
+              "intercept": -0.00026477033916881554,
               "coefficients": {
-                "sector_demand": -0.028346458017695503,
-                "property_starts_cumulative_yoy": 0.013549161662657086,
-                "manufacturing_production": -0.07839508572237767
+                "sector_demand": -0.04326380947182441,
+                "property_starts_cumulative_yoy": 0.023921302136140982,
+                "manufacturing_production": -0.08199537187627629
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 31
                 },
                 "construction_employment": {
@@ -5185,7 +5185,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-05-01",
           "input": {
-            "manufacturing_employment": 51.2,
+            "manufacturing_employment": 48.5,
             "nonmanufacturing_employment": 45.8,
             "construction_employment": 42.3,
             "services_employment": 46.4,
@@ -5201,15 +5201,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.000916689461885,
-              "intercept": 0.0048646553132407275,
+              "estimate": 5.012912202150489,
+              "intercept": -0.007352212228191074,
               "coefficients": {
-                "sector_demand": -0.09065485539483446
+                "sector_demand": -0.05910798962108463
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "nonmanufacturing_employment": {
@@ -5221,15 +5221,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.0340447109251025,
-              "intercept": -0.011735573085022988,
+              "estimate": 5.035331997346834,
+              "intercept": -0.01722707304632778,
               "coefficients": {
-                "sector_demand": -0.08332321442350779
+                "sector_demand": -0.06038709112947646
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "construction_employment": {
@@ -5246,16 +5246,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.0330257654010255,
-              "intercept": -0.01330732056707343,
+              "estimate": 5.027062468572764,
+              "intercept": -0.015847850819425347,
               "coefficients": {
-                "sector_demand": -0.08496113042990444,
-                "property_starts_cumulative_yoy": 0.01239878696456017
+                "sector_demand": -0.0778599810846251,
+                "property_starts_cumulative_yoy": 0.03123935656812604
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "construction_employment": {
@@ -5277,17 +5277,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.026278644648367,
-              "intercept": -0.011284020910723225,
+              "estimate": 5.014057323788941,
+              "intercept": -0.003326056374389798,
               "coefficients": {
-                "sector_demand": -0.02265828111214216,
-                "property_starts_cumulative_yoy": 0.010114300103803825,
-                "manufacturing_production": -0.08477886679210817
+                "sector_demand": -0.047097467505668685,
+                "property_starts_cumulative_yoy": 0.02321600983970783,
+                "manufacturing_production": -0.08414466834596633
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 32
                 },
                 "construction_employment": {
@@ -5325,7 +5325,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-06-01",
           "input": {
-            "manufacturing_employment": 48.5,
+            "manufacturing_employment": 49,
             "nonmanufacturing_employment": 45.4,
             "construction_employment": 40.9,
             "services_employment": 46.2,
@@ -5341,15 +5341,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.078102779653048,
-              "intercept": -0.0017992724007843547,
+              "estimate": 4.851660374148847,
+              "intercept": -0.00914001865969493,
               "coefficients": {
-                "sector_demand": -0.08884708678125984
+                "sector_demand": -0.06118207548457619
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "nonmanufacturing_employment": {
@@ -5361,15 +5361,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.047795966012877,
-              "intercept": -0.017767220767119472,
+              "estimate": 4.900250279306293,
+              "intercept": -0.020006251502378537,
               "coefficients": {
-                "sector_demand": -0.08005033706354797
+                "sector_demand": -0.06146866915610705
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "construction_employment": {
@@ -5386,16 +5386,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.045294367670398,
-              "intercept": -0.018759096730634046,
+              "estimate": 4.872879921353691,
+              "intercept": -0.017126767674330586,
               "coefficients": {
-                "sector_demand": -0.08177717095870621,
-                "property_starts_cumulative_yoy": 0.011560491010364575
+                "sector_demand": -0.07873278875130049,
+                "property_starts_cumulative_yoy": 0.03104783102658616
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "construction_employment": {
@@ -5417,17 +5417,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.0726350289664905,
-              "intercept": -0.01608630014354593,
+              "estimate": 4.999150600310421,
+              "intercept": -0.005238403438614786,
               "coefficients": {
-                "sector_demand": -0.018175899420460783,
-                "property_starts_cumulative_yoy": 0.009468499376984647,
-                "manufacturing_production": -0.08790304039560513
+                "sector_demand": -0.04843296008650168,
+                "property_starts_cumulative_yoy": 0.02364009695985341,
+                "manufacturing_production": -0.08441004927916461
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 33
                 },
                 "construction_employment": {
@@ -5465,7 +5465,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-07-01",
           "input": {
-            "manufacturing_employment": 50.6,
+            "manufacturing_employment": 48.7,
             "nonmanufacturing_employment": 45.4,
             "construction_employment": 43,
             "services_employment": 45.8,
@@ -5481,15 +5481,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.1583571583680925,
-              "intercept": -0.0005932049160757569,
+              "estimate": 5.089942399262071,
+              "intercept": -0.005319144613774779,
               "coefficients": {
-                "sector_demand": -0.08492119729519909
+                "sector_demand": -0.0582319631436276
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 34
                 },
                 "nonmanufacturing_employment": {
@@ -5501,15 +5501,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.19245252468621,
-              "intercept": -0.012489964398101374,
+              "estimate": 5.142098496136161,
+              "intercept": -0.014184251071957477,
               "coefficients": {
-                "sector_demand": -0.07061271250348602
+                "sector_demand": -0.0541830527828078
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 34
                 },
                 "construction_employment": {
@@ -5526,16 +5526,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.186863075770868,
-              "intercept": -0.012902425242205206,
+              "estimate": 5.121756176036167,
+              "intercept": -0.010380883585028311,
               "coefficients": {
-                "sector_demand": -0.07195499996862417,
-                "property_starts_cumulative_yoy": 0.009918653245746546
+                "sector_demand": -0.0668863851537781,
+                "property_starts_cumulative_yoy": 0.02614911708685844
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 34
                 },
                 "construction_employment": {
@@ -5557,17 +5557,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.219981660598232,
-              "intercept": -0.01486005816783444,
+              "estimate": 5.191045705129928,
+              "intercept": -0.00254617408450427,
               "coefficients": {
-                "sector_demand": -0.014765888378921226,
-                "property_starts_cumulative_yoy": 0.008998085861451935,
-                "manufacturing_production": -0.08264161252088933
+                "sector_demand": -0.0404603453242468,
+                "property_starts_cumulative_yoy": 0.020848892732498465,
+                "manufacturing_production": -0.07991454509814137
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.55,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 34
                 },
                 "construction_employment": {
@@ -5605,7 +5605,7 @@
           "training_first": "2023-04-01",
           "training_last": "2026-08-01",
           "input": {
-            "manufacturing_employment": 50.5,
+            "manufacturing_employment": 48.4,
             "nonmanufacturing_employment": 45.9,
             "construction_employment": 44.3,
             "services_employment": 46.2,
@@ -5621,15 +5621,15 @@
               "dropped": []
             },
             "M1": {
-              "estimate": 5.244287554149266,
-              "intercept": 0.012440937786798556,
+              "estimate": 5.250678796553545,
+              "intercept": -0.0021127783623704974,
               "coefficients": {
-                "sector_demand": -0.09327157530554347
+                "sector_demand": -0.0442049753871573
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 35
                 },
                 "nonmanufacturing_employment": {
@@ -5641,15 +5641,15 @@
               "dropped": []
             },
             "M2": {
-              "estimate": 5.264710407261392,
-              "intercept": 0.004733296404931066,
+              "estimate": 5.261587641163839,
+              "intercept": -0.003706354875146353,
               "coefficients": {
-                "sector_demand": -0.0821602183073686
+                "sector_demand": -0.048746957184569464
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 35
                 },
                 "construction_employment": {
@@ -5666,16 +5666,16 @@
               "dropped": []
             },
             "M3": {
-              "estimate": 5.254779358159748,
-              "intercept": 0.004133717439254309,
+              "estimate": 5.237846424118718,
+              "intercept": 0.00015638201070950625,
               "coefficients": {
-                "sector_demand": -0.08368603814628017,
-                "property_starts_cumulative_yoy": 0.010186285303051346
+                "sector_demand": -0.06053858031269144,
+                "property_starts_cumulative_yoy": 0.02278312703692746
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 35
                 },
                 "construction_employment": {
@@ -5697,17 +5697,17 @@
               "dropped": []
             },
             "M4": {
-              "estimate": 5.202967481489166,
-              "intercept": -0.0008728426328104069,
+              "estimate": 5.189299503962063,
+              "intercept": 0.008396645471872036,
               "coefficients": {
-                "sector_demand": -0.018566934961521533,
-                "property_starts_cumulative_yoy": 0.0082457328140109,
-                "manufacturing_production": -0.09243866832003743
+                "sector_demand": -0.031205469199299618,
+                "property_starts_cumulative_yoy": 0.0167541286850974,
+                "manufacturing_production": -0.09542684259813532
               },
               "transforms": {
                 "manufacturing_employment": {
-                  "median": 49.5,
-                  "scale": 0.7413,
+                  "median": 48.1,
+                  "scale": 0.1482600000000021,
                   "n": 35
                 },
                 "construction_employment": {
@@ -5754,12 +5754,12 @@
           "model": "M0",
           "status": "exploratory",
           "mae_improvement_vs_persistence": 0,
-          "mae_improvement_vs_pmi": 0.04626443023371696,
+          "mae_improvement_vs_pmi": 0.028633528785063422,
           "paired_mae_vs_pmi": {
-            "difference": -0.008354268454775394,
+            "difference": -0.0050766936100437275,
             "interval": [
-              -0.03744618232189599,
-              0.0207376454123452
+              -0.04186537641275026,
+              0.03171198919266281
             ]
           },
           "halves": [
@@ -5787,13 +5787,13 @@
           "n": 18,
           "first": "2025-02-01",
           "last": "2026-10-01",
-          "mae": 0.1805764906769978,
-          "rmse": 0.20153362539021955,
-          "direction_accuracy": 0.4444444444444444,
-          "correlation": -0.5785704223733095,
+          "mae": 0.17729891583226612,
+          "rmse": 0.21082657093654633,
+          "direction_accuracy": 0.5,
+          "correlation": -0.523257665503763,
           "model": "M1",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.04850865554385719,
+          "mae_improvement_vs_persistence": -0.029477575800253897,
           "mae_improvement_vs_pmi": 0,
           "paired_mae_vs_pmi": {
             "difference": 0,
@@ -5807,19 +5807,19 @@
               "n": 9,
               "first": "2025-02-01",
               "last": "2025-11-01",
-              "mae": 0.21504257105066948,
-              "rmse": 0.2301836774332576,
-              "direction_accuracy": 0.2222222222222222,
-              "correlation": -0.5746962510507332
+              "mae": 0.19019596707911696,
+              "rmse": 0.21951830908193867,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": -0.5379502214697147
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.1461104103033261,
-              "rmse": 0.16806867337238285,
-              "direction_accuracy": 0.6666666666666666,
-              "correlation": -0.5821976014447322
+              "mae": 0.1644018645854153,
+              "rmse": 0.2017607444562288,
+              "direction_accuracy": 0.4444444444444444,
+              "correlation": -0.5197650238860244
             }
           ]
         },
@@ -5827,19 +5827,19 @@
           "n": 18,
           "first": "2025-02-01",
           "last": "2026-10-01",
-          "mae": 0.18702774122874682,
-          "rmse": 0.2080576153352939,
-          "direction_accuracy": 0.4444444444444444,
-          "correlation": -0.5632341879114712,
+          "mae": 0.17978351939359058,
+          "rmse": 0.20959693255829456,
+          "direction_accuracy": 0.5,
+          "correlation": -0.5285259592858516,
           "model": "M2",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.08596752971530308,
-          "mae_improvement_vs_pmi": -0.03572586070070738,
+          "mae_improvement_vs_persistence": -0.04390430615633134,
+          "mae_improvement_vs_pmi": -0.014013642157152395,
           "paired_mae_vs_pmi": {
-            "difference": 0.006451250551749037,
+            "difference": 0.002484603561324455,
             "interval": [
-              -0.0037565960573517345,
-              0.016659097160849807
+              -0.012526750894911044,
+              0.017495958017559952
             ]
           },
           "halves": [
@@ -5847,19 +5847,19 @@
               "n": 9,
               "first": "2025-02-01",
               "last": "2025-11-01",
-              "mae": 0.21899525603656173,
-              "rmse": 0.23399231118865854,
-              "direction_accuracy": 0.3333333333333333,
-              "correlation": -0.541659346731603
+              "mae": 0.19895580990635628,
+              "rmse": 0.22416051054050584,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": -0.5263713420092282
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.15506022642093192,
-              "rmse": 0.17839153820349282,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": -0.596702676598813
+              "mae": 0.1606112288808249,
+              "rmse": 0.1939428106167185,
+              "direction_accuracy": 0.4444444444444444,
+              "correlation": -0.5363241329772682
             }
           ]
         },
@@ -5867,19 +5867,19 @@
           "n": 18,
           "first": "2025-02-01",
           "last": "2026-10-01",
-          "mae": 0.19370457421111967,
-          "rmse": 0.2135096973372437,
-          "direction_accuracy": 0.3888888888888889,
-          "correlation": -0.5009006099609277,
+          "mae": 0.18615590209680388,
+          "rmse": 0.2095574272815583,
+          "direction_accuracy": 0.4444444444444444,
+          "correlation": -0.46220161527808695,
           "model": "M3",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.12473623735488726,
-          "mae_improvement_vs_pmi": -0.0727009561704488,
+          "mae_improvement_vs_persistence": -0.08090523798144078,
+          "mae_improvement_vs_pmi": -0.049955106735773525,
           "paired_mae_vs_pmi": {
-            "difference": 0.01312808353412187,
+            "difference": 0.008856986264537743,
             "interval": [
-              -0.014259432229514674,
-              0.040515599297758415
+              -0.03290042276476173,
+              0.05061439529383722
             ]
           },
           "halves": [
@@ -5887,19 +5887,19 @@
               "n": 9,
               "first": "2025-02-01",
               "last": "2025-11-01",
-              "mae": 0.22775596525236677,
-              "rmse": 0.2415239759081998,
+              "mae": 0.2097697643257719,
+              "rmse": 0.2209694866093554,
               "direction_accuracy": 0.3333333333333333,
-              "correlation": -0.43553300677378504
+              "correlation": -0.41089997510289517
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.15965318316987254,
-              "rmse": 0.1812152056963712,
-              "direction_accuracy": 0.4444444444444444,
-              "correlation": -0.61897796016609
+              "mae": 0.16254203986783583,
+              "rmse": 0.19748700373778805,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": -0.5654502173059744
             }
           ]
         },
@@ -5907,19 +5907,19 @@
           "n": 18,
           "first": "2025-02-01",
           "last": "2026-10-01",
-          "mae": 0.17521964393233042,
-          "rmse": 0.19344858932585524,
+          "mae": 0.16911862805427688,
+          "rmse": 0.19048605256090834,
           "direction_accuracy": 0.5,
-          "correlation": -0.43966536273688245,
+          "correlation": -0.4032762887436118,
           "model": "M4",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.017404384123207883,
-          "mae_improvement_vs_pmi": 0.029665250025538104,
+          "mae_improvement_vs_persistence": 0.018020869362264214,
+          "mae_improvement_vs_pmi": 0.046138397065711434,
           "paired_mae_vs_pmi": {
-            "difference": -0.005356846744667385,
+            "difference": -0.008180287777989244,
             "interval": [
-              -0.030710146033670664,
-              0.019996452544335894
+              -0.06566938064093965,
+              0.04930880508496116
             ]
           },
           "halves": [
@@ -5927,19 +5927,19 @@
               "n": 9,
               "first": "2025-02-01",
               "last": "2025-11-01",
-              "mae": 0.20627856017310048,
-              "rmse": 0.22003117898114366,
-              "direction_accuracy": 0.3333333333333333,
-              "correlation": -0.39923086088957016
+              "mae": 0.19772425654570125,
+              "rmse": 0.21271452644969022,
+              "direction_accuracy": 0.4444444444444444,
+              "correlation": -0.3503013415284963
             },
             {
               "n": 9,
               "first": "2025-12-01",
               "last": "2026-10-01",
-              "mae": 0.14416072769156033,
-              "rmse": 0.1625761166361612,
-              "direction_accuracy": 0.6666666666666666,
-              "correlation": -0.508902068193541
+              "mae": 0.14051299956285254,
+              "rmse": 0.1652948961031717,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": -0.5011202504918303
             }
           ]
         }
