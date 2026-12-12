@@ -25,21 +25,21 @@ Each expanding training window contains at least 18 common earlier eligible mont
 
 MAE and RMSE are in percentage points. Direction accuracy compares the sign of the predicted and realized change from the available persistence value. An exactly flat move is a third category. Pearson correlation uses forecasts versus outcomes on identical held-out months. Stability uses early and late test halves and reported per-fold coefficients. Approximate paired intervals on absolute error differences against M1 use Bartlett-weighted lag-2 serial covariance and a normal 95% multiplier. Excluded months make this an observed-case interval and the small sample makes it descriptive. The separate ±3-month Pearson analysis compares first-reported levels on shared observation months and records its sample and range. Positive lag means the feature period was earlier. Publication-constrained prediction is assessed only in the rolling backtests.
 
-## Initial actual results
+## Corrected results through October 2026
+
+The [input correction](pmi-correction.md) reset the manufacturing calibration to a median of 48.1 and a scale of 0.14826 across 24 observations. The construction and services parameters are unchanged. The following results include the [year-end property backfill](real-estate-year-end.md).
 
 | Model | Same month MAE | RMSE | Direction | Next period MAE | RMSE | Direction |
 |---|---:|---:|---:|---:|---:|---:|
-| M0 | 0.1000 | 0.1192 | 21.1% | 0.1625 | 0.1936 | 18.8% |
-| M1 | 0.0962 | 0.1151 | 52.6% | 0.1632 | 0.1877 | 43.8% |
-| M2 | 0.0995 | 0.1170 | 52.6% | 0.1673 | 0.1917 | 43.8% |
-| M3 | 0.0985 | 0.1163 | 52.6% | 0.1773 | 0.1987 | 50.0% |
-| M4 | 0.0974 | 0.1161 | 57.9% | 0.1624 | 0.1861 | 50.0% |
+| M0 | 0.10000 | 0.11921 | 21.1% | 0.17222 | 0.20138 | 16.7% |
+| M1 | 0.09972 | 0.11795 | 42.1% | 0.17730 | 0.21083 | 50.0% |
+| M2 | 0.09993 | 0.11727 | 42.1% | 0.17978 | 0.20960 | 50.0% |
+| M3 | 0.09443 | 0.11540 | 47.4% | 0.18616 | 0.20956 | 44.4% |
+| M4 | 0.09409 | 0.11588 | 52.6% | 0.16912 | 0.19049 | 50.0% |
 | M5 | Unavailable | | | Unavailable | | |
 
-Same month has 19 held-out cases between November 2024 and October 2026, from 37 eligible cases. Next period has 16 between April 2025 and October 2026, from 34 eligible cases. Candidate eligibility omitted four same-month cases and six next-period cases due to missing required feature observations or publication timing. The next-period M4 improvement over M1 is about 0.00081 percentage points of MAE. Its approximate paired interval is −0.0226 to +0.0210, and its early-half MAE is 0.1932 versus M1's 0.1856. Late-half MAE is 0.1316 versus 0.1408. Next-period correlations range from −0.55 to −0.44 across M0–M4. M2 and M3 increased next-period error versus M1. The review found no stable incremental forecasting value and retains the existing benchmark. Same-month level correlations for construction staffing (0.35, 42 pairs), service staffing (0.28, 42), new starts (0.23, 39) and manufacturing production (0.26, 42) are exploratory associations. Short series, revised denominators, incomplete sources and publication lag constrain interpretation.
+Each horizon has 37 eligible cases. Same-month testing covers 19 months from November 2024 through October 2026. Next-period testing covers 18 months from February 2025 through October 2026. Incomplete features excluded four and three cases respectively. Forecast origins, outcomes, training windows and persistence estimates match the pre-correction comparisons on those months.
+
+M4's next-period MAE was 0.00818 percentage points below M1's. The paired interval for M4 minus M1 spans −0.06567 to +0.04931. M4 had higher error in the first half (0.19772 versus 0.19020) and lower error in the second (0.14051 versus 0.16440). All five next-period level correlations were negative. These short, unstable comparisons provide insufficient evidence to change the benchmark. M1 uses the study's own origins and ridge fitting, so its results differ from the [classic 20-fold PMI experiment](methodology.md).
 
 [Out-of-sample folds and metrics](../public/data/research-models.json) · [Research series and their provenance](multidimensional-data.md)
-
-## Year-end property update
-
-The [year-end backfill](real-estate-year-end.md) restored 42 verified observations without changing the existing model definitions. Its report compares the original and recomputed folds and the original 16 test months. The current downloadable model artifact uses the recomputed sample.

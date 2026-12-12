@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
-import { manifestSchema } from '../../src/lib/market/schema';
+import { datasetSchema, manifestSchema } from '../../src/lib/market/schema';
 
 const locales = {
   en: 'China Employment Watch',
@@ -97,9 +97,34 @@ test('reads the localized version manifest and downloads the matching publicatio
   expect(datasetDownload.suggestedFilename()).toBe('latest.json');
   const bytes = await readFile(await datasetDownload.path());
   expect(createHash('sha256').update(bytes).digest('hex')).toBe(manifest.sha256);
+  const dataset = datasetSchema.parse(JSON.parse(bytes.toString()));
+  expect(dataset.dataset_version).toBe(manifest.dataset_version);
+  const status = await request.get(manifest.health);
+  expect((await status.json()).dataset_version).toBe(dataset.dataset_version);
+  for (const [month, value] of [['2024-03', 48.1], ['2026-10', 48.4], ['2026-11', 48.3]] as const) {
+    const rows = dataset.series.filter((r) => r.series_id === 'manufacturing_pmi_employment' &&
+      r.observation_period.start === month + '-01');
+    expect(rows).toHaveLength(1);
+    expect(rows[0].value).toBe(value);
+  }
 });
 
-test('zooms from full coverage to one exact day without changing other charts', async ({ page }) => {
+for (const [locale, from, to, label] of [
+  ['zh-CN', '开始日期', '结束日期', '制造业 PMI 从业人员'],
+  ['en', 'Start date', 'End date', 'Manufacturing PMI employment'],
+]) {
+  test(`shows the original manufacturing employment reading and source in ${locale}`, async ({ page }) => {
+    await page.goto('/' + locale);
+    const pmi = page.getByTestId('pmi-chart');
+    await pmi.getByLabel(from).fill('2024-03-31');
+    await pmi.getByLabel(to).fill('2024-03-31');
+    const row = pmi.getByRole('listitem').filter({ hasText: new RegExp('^' + label) });
+    await expect(row.locator('strong')).toContainText('48.1');
+    await expect(row.getByRole('link')).toHaveAttribute('href', 'https://www.stats.gov.cn/zwfwck/sjfb/202404/t20240411_1948446.html');
+  });
+}
+
+test('zooms from full coverage to one exact day without changing other charts', async ({ page, request }) => {
   await page.goto('/en');
   const official = page.getByTestId('official-chart');
   const pmi = page.getByTestId('pmi-chart');
@@ -112,9 +137,21 @@ test('zooms from full coverage to one exact day without changing other charts', 
   await expect(pmi.getByLabel('Start date')).toHaveValue('2023-01-01');
   await official.getByRole('button', { name: 'Zoom out' }).click();
   await official.getByRole('button', { name: 'Reset' }).click();
-  await from.fill(last);
-  await expect(from).toHaveValue(last);
-  await expect(to).toHaveValue(last);
+  // The shared axis can extend past either unemployment series when PMI arrives first.
+  const { series } = datasetSchema.parse(await (await request.get('/data/latest.json')).json());
+  const rates = series.filter((r) => r.source_id === 'nbs-labour' && r.value !== null);
+  const cities = new Set(rates.filter((r) => r.series_id === 'city_unemployment').map((r) => r.observation_period.end));
+  const shared = rates.findLast((r) => r.series_id === 'urban_unemployment' && cities.has(r.observation_period.end));
+  if (!shared) throw new Error('No shared unemployment period');
+  if (!rates.some((r) => r.observation_period.end === last)) {
+    await from.fill(last);
+    await expect(official.getByRole('status')).toHaveText('No observations in this date range.');
+  }
+  const day = shared.observation_period.end;
+  await from.fill(day);
+  await to.fill(day);
+  await expect(from).toHaveValue(day);
+  await expect(to).toHaveValue(day);
   await expect(official.getByRole('listitem')).toHaveCount(2);
   const toggle = official.getByRole('button', { name: 'National urban unemployment' });
   await toggle.click();

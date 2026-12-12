@@ -6,7 +6,7 @@ import type { ResponseMetadata } from './sources/http';
 import { cutoffForRun } from './sources/nbs-release';
 import { parseSectorPmi } from './sources/nbs-pmi';
 import { releaseSignature } from './research/observations';
-import { latestFile, healthFile, preparePublication, publish } from './publish';
+import { coverageEnd, latestFile, healthFile, preparePublication, publish, publishOffline } from './publish';
 import { mergeObservations, readRevisions, revisionFile } from './quality';
 import { releaseIndexFile, releaseIndexSchema } from './replay-history';
 import { observationsFile, observationsSchema, readOptionalJson, readOriginal, storeOriginal, writeJson } from './storage';
@@ -24,9 +24,10 @@ async function main() {
   const prev = observationsSchema.parse(await readOptionalJson(observationsFile) ?? []);
   const oldRevisions = await readRevisions();
   if (args.includes('--from-archive')) {
-    const asOf = prev.reduce((end, row) => row.observation_period.end > end ? row.observation_period.end : end, INITIAL_END);
+    const through = previous ? coverageEnd(previous) : INITIAL_END;
+    const asOf = prev.reduce((end, row) => row.observation_period.end > end ? row.observation_period.end : end, through);
     const prepared = await preparePublication(prev, oldRevisions, asOf);
-    if (prepared.changed) await publish(prepared.dataset);
+    if (prepared.changed) await publishOffline(prepared.dataset);
     return;
   }
 

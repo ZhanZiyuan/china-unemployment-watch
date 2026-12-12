@@ -1,5 +1,5 @@
 import { businessDate, HISTORY_START, INITIAL_END } from '../src/lib/market/dates';
-import { datasetSchema, manifestSchema, type Dataset, type Observation } from '../src/lib/market/schema';
+import { datasetSchema, healthSchema, manifestSchema, type Dataset, type Observation } from '../src/lib/market/schema';
 import { profile, validateEvidence, type Revision } from './quality';
 import { sha256 } from './sources/http';
 import { readJson, readOptionalJson, writeAtomic, writeJson } from './storage';
@@ -15,6 +15,22 @@ export function dataFingerprint(dataset: Omit<Dataset, 'dataset_version' | 'gene
     if (value === null || typeof value !== 'object' || Array.isArray(value)) return value;
     return Object.fromEntries(Object.entries(value).sort(([a], [b]) => a.localeCompare(b)));
   }));
+}
+
+// Offline replay must retain the publication window, including pending months after the last observed period.
+export function coverageEnd(dataset: Dataset) {
+  return dataset.coverage.reduce<string>((end, row) => {
+    const through = row.not_yet_published?.end ?? row.last;
+    return through && through > end ? through : end;
+  }, dataset.initial_end);
+}
+
+export async function publishOffline(dataset: Dataset) {
+  const saved = await readOptionalJson(healthFile);
+  const health = saved === undefined ? null : healthSchema.parse(saved);
+  await publish(dataset);
+  // Only the snapshot pointer changes. No collection took place.
+  if (health) await writeJson(healthFile, { ...health, dataset_version: dataset.dataset_version });
 }
 
 export async function preparePublication(rows: Observation[], revisions: Revision[], asOf: string) {

@@ -2,11 +2,11 @@
   "algorithm_version": "sector-pressure-1.0.0",
   "baseline_start": "2023-01-01",
   "baseline_end": "2024-12-31",
-  "archive_sha256": "d77d95e0a6a612f917cc8a0c10203610dbb35cf59dca617a603e2739a2dee7cc",
+  "archive_sha256": "f9a26dcc0b5e846cd429fb47d35d65b25bab66272f89952c69ae7850770dd046",
   "parameters": {
     "manufacturing_pmi_employment": {
-      "median": 49.55,
-      "scale": 1.0378200000000042,
+      "median": 48.1,
+      "scale": 0.1482600000000021,
       "n": 24
     },
     "construction_pmi_employment": {

@@ -24,14 +24,6 @@ The 42 new rows bring the research snapshot to 986 observations and each propert
 
 ## Rolling model comparison
 
-The sector pressure series and the 19 same-month test folds are identical to the audited snapshot. The next-period comparison adds February 2025 and February 2026, when the previous December property values had already been published. January begins before the December reports are published and the next-period specification uses a two-month property lag. Unemployment outcomes and all input vintages continue to satisfy the published strict forecast-origin cutoff.
+The property backfill kept the same 19 same-month test folds and added February 2025 and February 2026 to the next-period comparison. Each February origin followed publication of the preceding December property report. January begins before that report is published.
 
-| Next-period model | Before, 16 observations | After, 18 observations | After on the original 16 months, MAE |
-|---|---:|---:|---:|
-| M0 persistence | 0.16250 / 0.19365 / 18.75% | 0.17222 / 0.20138 / 16.67% | 0.16250 |
-| M1 headline PMI | 0.16321 / 0.18768 / 43.75% | 0.18058 / 0.20153 / 44.44% | 0.17178 |
-| M2 sector PMI | 0.16728 / 0.19172 / 43.75% | 0.18703 / 0.20806 / 44.44% | 0.17697 |
-| M3 property | 0.17734 / 0.19871 / 50.00% | 0.19370 / 0.21351 / 38.89% | 0.18570 |
-| M4 manufacturing | 0.16240 / 0.18608 / 50.00% | 0.17522 / 0.19345 / 50.00% | 0.17062 |
-
-The first two columns show MAE, RMSE and direction accuracy. Errors are percentage points. The additional reports changed both the training and test samples for the next-period evaluation. M3's MAE also rose on the original 16 test months with the updated training history. The evidence does not support promoting an enhanced index. [Recomputed held-out folds](../public/data/research-models.json)
+The original comparison used the incorrect manufacturing PMI input. Its results are superseded by the [corrected 19- and 18-fold results](multidimensional-methodology.md) and the [downloadable model report](../public/data/research-models.json). The [historical audit](https://github.com/ZhanZiyuan/china-unemployment-watch/blob/4df985ffe6ff5ddb1250100c9695a3b7a251bd22/docs/real-estate-year-end.md) preserves the earlier calculations.

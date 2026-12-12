@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { readFile } from 'node:fs/promises';
 import { isDeepStrictEqual } from 'node:util';
 import { z } from 'zod';
@@ -5,7 +6,7 @@ import { businessDate } from '../src/lib/market/dates';
 import { datasetSchema, healthSchema, manifestSchema, researchDatasetSchema, researchHealthSchema } from '../src/lib/market/schema';
 import { researchModelSchema } from '../src/lib/market/research-model-schema';
 import { buildResearchModels, researchModelFile } from './indexing/multidimensional';
-import { dataFingerprint, healthFile, latestFile, manifestFile, preparePublication } from './publish';
+import { coverageEnd, dataFingerprint, healthFile, latestFile, manifestFile, preparePublication } from './publish';
 import { readRevisions } from './quality';
 import { sha256 } from './sources/http';
 import { observationsFile, observationsSchema, readJson, readOptionalJson, writeJson } from './storage';
@@ -43,7 +44,7 @@ async function validateResearch() {
   console.log(`Verified ${published.series.length} research observations and rolling folds (${published.dataset_version.slice(0, 12)}).`);
 }
 
-async function main() {
+export async function validateData() {
   for (const [name, schema] of Object.entries(schemas)) {
     const path = `public/data/${name}`;
     const expected = z.toJSONSchema(schema);
@@ -60,15 +61,16 @@ async function main() {
   const health = await readOptionalJson(healthFile);
   if (health !== undefined) {
     const status = healthSchema.parse(health);
+    if (status.dataset_version !== dataset_version) throw new Error('Collection status points to another dataset');
     if (Date.parse(status.attempted_at) > Date.parse(status.completed_at)) throw new Error('Invalid collection time order');
   }
   if (!isDeepStrictEqual(series, rows)) throw new Error('Public observations differ from processed observations');
   const revisions = await readRevisions();
-  const prepared = await preparePublication(rows, revisions, dataset.coverage.map((item) =>
-    item.not_yet_published?.end ?? item.last ?? dataset.initial_end).sort().at(-1) ?? dataset.initial_end);
+  const prepared = await preparePublication(rows, revisions, coverageEnd(dataset));
   if (prepared.changed || manifest.sha256 !== sha256(bytes) || manifest.dataset_version !== dataset_version ||
       manifest.algorithm_version !== dataset.algorithm_version || manifest.generated_at !== generatedAt ||
-      manifest.observation_end !== dataset.observation_end || manifest.quality_status !== dataset.quality_status ||
+      manifest.observation_start !== dataset.observation_start || manifest.observation_end !== dataset.observation_end ||
+      manifest.quality_status !== dataset.quality_status ||
       dataset_version !== dataFingerprint({ ...content, series: dataset.series })) {
     throw new Error('Dataset version or manifest does not match the verified publication');
   }
@@ -76,7 +78,7 @@ async function main() {
   await validateResearch();
 }
 
-void main().catch((error: unknown) => {
+if (process.argv[1] === fileURLToPath(import.meta.url)) void validateData().catch((error: unknown) => {
   console.error(error);
   process.exitCode = 1;
 });

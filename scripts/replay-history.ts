@@ -3,7 +3,7 @@ import { HISTORY_START, INITIAL_END } from '../src/lib/market/dates';
 import { digestSchema, observationKey, type Observation } from '../src/lib/market/schema';
 import { parseLabour } from './sources/nbs-labour';
 import { parsePmi } from './sources/nbs-pmi';
-import { releaseUrls } from './sources/nbs-release';
+import { pmiTitle, readRelease, releaseUrls } from './sources/nbs-release';
 import { observationsFile, readJson, readOriginal, writeJson } from './storage';
 
 const releaseSchema = z.object({
@@ -18,7 +18,19 @@ export const releaseIndexSchema = z.record(digestSchema, releaseSchema);
 export async function replayRelease(hash: string, release: z.infer<typeof releaseSchema>) {
   const original = await readOriginal(hash);
   if (!releaseUrls(release).includes(original.meta.url)) throw new Error(`Unrecognized archived URL: ${hash}`);
-  return (release.kind === 'nbs-pmi' ? parsePmi : parseLabour)(original, release);
+  if (release.kind === 'nbs-labour') return parseLabour(original, release);
+  const content = readRelease(original, release);
+  const rows = parsePmi(original, release, content);
+  // The prose describes only the issue month, never the preceding rows of the rolling table.
+  const [, year, month] = pmiTitle.exec(release.title)!;
+  const period = `${year}-${month.padStart(2, '0')}-01`;
+  const employment = rows.find((r) => r.series_id === 'manufacturing_pmi_employment' && r.observation_period.start === period);
+  const section = /一、中国制造业采购经理指数运行情况(.*?)二、中国非制造业/u.exec(content.text)?.[1] ?? '';
+  const stated = [...section.matchAll(/从业人员指数为(\d+(?:\.\d+)?)%/gu)];
+  if (stated.length !== 1 || Number(stated[0][1]) !== employment?.value) {
+    throw new Error(`Manufacturing employment does not match the release narrative: ${period} (${hash})`);
+  }
+  return rows;
 }
 
 async function replayInitialHistory() {

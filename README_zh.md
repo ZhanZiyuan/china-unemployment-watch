@@ -34,7 +34,7 @@
 
 [数据来源与覆盖范围](docs/data-sources.md) · [统计方法和回测](docs/methodology.md) · [采集架构与部署](docs/data-pipeline.md) · [仓库审计](docs/repository-audit.md)
 
-分行业就业压力指数和按发布时点滚动的模型对照独立发布。初始样本外回测中，新增指标没有稳定改善 PMI 基准。
+分行业就业压力指数和按发布时点滚动的模型对照独立发布。[制造业 PMI 数据更正](docs/pmi-correction.md)覆盖 2023 年 1 月至 2026 年 11 月。更正后的滚动回测尚不足以支持更换基准。
 
 [多维度数据来源](docs/multidimensional-data.md) · [模型方法和结果](docs/multidimensional-methodology.md) · [金融数据授权](docs/financial-data.md)
 
@@ -63,7 +63,7 @@ pnpm dev
 
 - `pnpm fetch-data` 增量采集近期发布并记录已确认的修订。
 - `pnpm fetch-data --backfill` 尝试补采初始历史范围。
-- `pnpm fetch-data --from-archive` 使用归档证据离线重建发布快照。
+- `pnpm fetch-data --from-archive` 用原始归档核验已处理的观测，再离线生成快照。重新提取字段见[更正步骤](docs/pmi-correction.md)。
 - `pnpm fetch-research` 更新新增官方数据源，补采初始区间可加 `--backfill`。
 - `pnpm build-research-models` 离线重建独立研究模型报告。任一数据快照变化后重新运行。
 
