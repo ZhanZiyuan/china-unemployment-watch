@@ -1,7 +1,7 @@
 {
   "algorithm_version": "sector-pressure-1.0.0",
-  "dataset_version": "3345e0c6c3d4c7427931e22c81ba45c0af780d6cdf17d016775d7ffff4d829d5",
-  "core_dataset_version": "d9136561ffb4e4000cfe6b3300e9b00eed55d5a1a33fe01cc3916c1f1dda2386",
+  "dataset_version": "ffbf1de90b8da97d36f6bfa0cc250f7026041da308e2d6f4762c8c4e927235de",
+  "core_dataset_version": "a0ea1714b90869fe75d93680c92f1b841bef64d25be59a36a1bf012d028af349",
   "calibration_sha256": "0b9dfcbf4948fa0220b2b3d34a91188440ca1bea89d8067464af8e6f60d12c9f",
   "pressure": {
     "status": "exploratory",
@@ -3002,9 +3002,149 @@
               "dropped": []
             }
           }
+        },
+        {
+          "month": "2026-11-01",
+          "forecast_origin": "2026-11-19T16:00:00.000Z",
+          "outcome_available_at": "2026-12-15T02:00:00.000Z",
+          "prior": 5.1,
+          "actual": 5.1,
+          "training_count": 37,
+          "training_first": "2023-03-01",
+          "training_last": "2026-10-01",
+          "input": {
+            "manufacturing_employment": 48.4,
+            "nonmanufacturing_employment": 46,
+            "construction_employment": 42,
+            "services_employment": 46.7,
+            "property_starts_cumulative_yoy": -24.4,
+            "manufacturing_production": 49.8
+          },
+          "forecasts": {
+            "M0": {
+              "estimate": 5.1,
+              "intercept": 0,
+              "coefficients": {},
+              "transforms": {},
+              "dropped": []
+            },
+            "M1": {
+              "estimate": 5.070997874023592,
+              "intercept": -0.015726368871053824,
+              "coefficients": {
+                "sector_demand": -0.02811805354913901
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
+                  "n": 37
+                },
+                "nonmanufacturing_employment": {
+                  "median": 45.8,
+                  "scale": 0.7413,
+                  "n": 37
+                }
+              },
+              "dropped": []
+            },
+            "M2": {
+              "estimate": 5.071405482405828,
+              "intercept": -0.019399777671138978,
+              "coefficients": {
+                "sector_demand": -0.030672273172250755
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
+                  "n": 37
+                },
+                "construction_employment": {
+                  "median": 42.9,
+                  "scale": 4.003020000000004,
+                  "n": 37
+                },
+                "services_employment": {
+                  "median": 46.5,
+                  "scale": 0.44477999999999573,
+                  "n": 37
+                }
+              },
+              "dropped": []
+            },
+            "M3": {
+              "estimate": 5.06186985751354,
+              "intercept": -0.0190421232685936,
+              "coefficients": {
+                "sector_demand": -0.0362233555446725,
+                "property_starts_cumulative_yoy": 0.012200628161442848
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
+                  "n": 37
+                },
+                "construction_employment": {
+                  "median": 42.9,
+                  "scale": 4.003020000000004,
+                  "n": 37
+                },
+                "services_employment": {
+                  "median": 46.5,
+                  "scale": 0.44477999999999573,
+                  "n": 37
+                },
+                "property_starts_cumulative_yoy": {
+                  "median": -23.1,
+                  "scale": 1.9273799999999957,
+                  "n": 37
+                }
+              },
+              "dropped": []
+            },
+            "M4": {
+              "estimate": 5.104139309875459,
+              "intercept": -0.014551069584297983,
+              "coefficients": {
+                "sector_demand": -0.012270032522088805,
+                "property_starts_cumulative_yoy": 0.01498935446497763,
+                "manufacturing_production": -0.03852244707168697
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.2,
+                  "scale": 0.2965200000000042,
+                  "n": 37
+                },
+                "construction_employment": {
+                  "median": 42.9,
+                  "scale": 4.003020000000004,
+                  "n": 37
+                },
+                "services_employment": {
+                  "median": 46.5,
+                  "scale": 0.44477999999999573,
+                  "n": 37
+                },
+                "property_starts_cumulative_yoy": {
+                  "median": -23.1,
+                  "scale": 1.9273799999999957,
+                  "n": 37
+                },
+                "manufacturing_production": {
+                  "median": 50.8,
+                  "scale": 1.1860799999999958,
+                  "n": 37
+                }
+              },
+              "dropped": []
+            }
+          }
         }
       ],
-      "eligible_cases": 37,
+      "eligible_cases": 38,
       "exclusions": {
         "target_unavailable": 3,
         "prior_unavailable": 1,
@@ -3012,22 +3152,22 @@
       },
       "metrics": [
         {
-          "n": 19,
+          "n": 20,
           "first": "2024-11-01",
-          "last": "2026-10-01",
-          "mae": 0.10000000000000002,
-          "rmse": 0.119207912135854,
-          "direction_accuracy": 0.21052631578947367,
-          "correlation": 0.5272743858924673,
+          "last": "2026-11-01",
+          "mae": 0.09500000000000001,
+          "rmse": 0.11618950038622256,
+          "direction_accuracy": 0.25,
+          "correlation": 0.53213838715618,
           "model": "M0",
           "status": "exploratory",
           "mae_improvement_vs_persistence": 0,
-          "mae_improvement_vs_pmi": -0.0028527692573154795,
+          "mae_improvement_vs_pmi": 0.012267267875434307,
           "paired_mae_vs_pmi": {
-            "difference": 0.00028446541155071145,
+            "difference": -0.001179864157847188,
             "interval": [
-              -0.018734923102081438,
-              0.01930385392518286
+              -0.019078613837911568,
+              0.01671888552221719
             ]
           },
           "halves": [
@@ -3041,27 +3181,27 @@
               "correlation": 0.5613798443568248
             },
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.11111111111111122,
-              "rmse": 0.12472191289246481,
-              "direction_accuracy": 0.1111111111111111,
-              "correlation": 0.42460388780422365
+              "last": "2026-11-01",
+              "mae": 0.10000000000000009,
+              "rmse": 0.11832159566199242,
+              "direction_accuracy": 0.2,
+              "correlation": 0.45623365145964184
             }
           ]
         },
         {
-          "n": 19,
+          "n": 20,
           "first": "2024-11-01",
-          "last": "2026-10-01",
-          "mae": 0.09971553458844931,
-          "rmse": 0.11795195054885352,
-          "direction_accuracy": 0.42105263157894735,
-          "correlation": 0.5480691175278981,
+          "last": "2026-11-01",
+          "mae": 0.09617986415784721,
+          "rmse": 0.11514810320592692,
+          "direction_accuracy": 0.4,
+          "correlation": 0.5523797850436102,
           "model": "M1",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.0028446541155070504,
+          "mae_improvement_vs_persistence": -0.012419622714181067,
           "mae_improvement_vs_pmi": 0,
           "paired_mae_vs_pmi": {
             "difference": 0,
@@ -3081,33 +3221,33 @@
               "correlation": 0.5954950585128749
             },
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.10323782958219437,
-              "rmse": 0.12516559849698633,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": 0.4620080310964831
+              "last": "2026-11-01",
+              "mae": 0.09581425922161566,
+              "rmse": 0.11909616565411772,
+              "direction_accuracy": 0.5,
+              "correlation": 0.4861539668783352
             }
           ]
         },
         {
-          "n": 19,
+          "n": 20,
           "first": "2024-11-01",
-          "last": "2026-10-01",
-          "mae": 0.09993352315228379,
-          "rmse": 0.11726971566384888,
-          "direction_accuracy": 0.42105263157894735,
-          "correlation": 0.5474903129622767,
+          "last": "2026-11-01",
+          "mae": 0.09636657287437819,
+          "rmse": 0.11447907766534518,
+          "direction_accuracy": 0.4,
+          "correlation": 0.5523225863369781,
           "model": "M2",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.0006647684771622364,
-          "mae_improvement_vs_pmi": -0.0021861043490782883,
+          "mae_improvement_vs_persistence": -0.014384977625033546,
+          "mae_improvement_vs_pmi": -0.0019412453756906256,
           "paired_mae_vs_pmi": {
-            "difference": 0.0002179885638344814,
+            "difference": 0.0001867087165309922,
             "interval": [
-              -0.00488579503765734,
-              0.005321772165326303
+              -0.004652994151995579,
+              0.005026411585057564
             ]
           },
           "halves": [
@@ -3121,33 +3261,33 @@
               "correlation": 0.5952388023522411
             },
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.10558631134567037,
-              "rmse": 0.12428933124187945,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": 0.4493463200897398
+              "last": "2026-11-01",
+              "mae": 0.09788713197052053,
+              "rmse": 0.11825742563637436,
+              "direction_accuracy": 0.5,
+              "correlation": 0.47763059408345865
             }
           ]
         },
         {
-          "n": 19,
+          "n": 20,
           "first": "2024-11-01",
-          "last": "2026-10-01",
-          "mae": 0.09443340597318449,
-          "rmse": 0.11540002077464746,
-          "direction_accuracy": 0.47368421052631576,
-          "correlation": 0.5667590393752128,
+          "last": "2026-11-01",
+          "mae": 0.09161824279884825,
+          "rmse": 0.11280071783172081,
+          "direction_accuracy": 0.45,
+          "correlation": 0.5721605345381536,
           "model": "M3",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.0556659402681553,
-          "mae_improvement_vs_pmi": 0.052971973093916325,
+          "mae_improvement_vs_persistence": 0.0355974442226501,
+          "mae_improvement_vs_pmi": 0.047428028714124326,
           "paired_mae_vs_pmi": {
-            "difference": -0.005282128615264821,
+            "difference": -0.004561621358998957,
             "interval": [
-              -0.016853595573972716,
-              0.006289338343443074
+              -0.015671211170744652,
+              0.006547968452746737
             ]
           },
           "halves": [
@@ -3161,33 +3301,33 @@
               "correlation": 0.6771810714074106
             },
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.10392161867441826,
-              "rmse": 0.1271000955734882,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": 0.43437118025126864
+              "last": "2026-11-01",
+              "mae": 0.09734247105562241,
+              "rmse": 0.12117913038933158,
+              "direction_accuracy": 0.5,
+              "correlation": 0.46552043788497105
             }
           ]
         },
         {
-          "n": 19,
+          "n": 20,
           "first": "2024-11-01",
-          "last": "2026-10-01",
-          "mae": 0.09409329607605087,
-          "rmse": 0.11587952329188433,
-          "direction_accuracy": 0.5263157894736842,
-          "correlation": 0.5938725576253487,
+          "last": "2026-11-01",
+          "mae": 0.08959559676602127,
+          "rmse": 0.11294918068206117,
+          "direction_accuracy": 0.5,
+          "correlation": 0.5967955072197053,
           "model": "M4",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.059067039239491526,
-          "mae_improvement_vs_pmi": 0.05638277461583907,
+          "mae_improvement_vs_persistence": 0.05688845509451301,
+          "mae_improvement_vs_pmi": 0.06845785705228336,
           "paired_mae_vs_pmi": {
-            "difference": -0.005622238512398444,
+            "difference": -0.0065842673918259376,
             "interval": [
-              -0.023172951363595103,
-              0.011928474338798213
+              -0.023427426959086357,
+              0.010258892175434482
             ]
           },
           "halves": [
@@ -3201,13 +3341,13 @@
               "correlation": 0.6428094694147642
             },
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.10028345130300635,
-              "rmse": 0.12121132612819,
-              "direction_accuracy": 0.6666666666666666,
-              "correlation": 0.5036057512344821
+              "last": "2026-11-01",
+              "mae": 0.09066903716025161,
+              "rmse": 0.11499861047944666,
+              "direction_accuracy": 0.6,
+              "correlation": 0.5238098806314495
             }
           ]
         }
@@ -5734,9 +5874,149 @@
               "dropped": []
             }
           }
+        },
+        {
+          "month": "2026-11-01",
+          "forecast_origin": "2026-10-31T16:00:00.000Z",
+          "outcome_available_at": "2026-12-15T02:00:00.000Z",
+          "prior": 5.2,
+          "actual": 5.1,
+          "training_count": 36,
+          "training_first": "2023-04-01",
+          "training_last": "2026-09-01",
+          "input": {
+            "manufacturing_employment": 48.4,
+            "nonmanufacturing_employment": 46,
+            "construction_employment": 42,
+            "services_employment": 46.7,
+            "property_starts_cumulative_yoy": -24.9,
+            "manufacturing_production": 49.8
+          },
+          "forecasts": {
+            "M0": {
+              "estimate": 5.2,
+              "intercept": 0,
+              "coefficients": {},
+              "transforms": {},
+              "dropped": []
+            },
+            "M1": {
+              "estimate": 5.158890193207585,
+              "intercept": -0.008404510753241893,
+              "coefficients": {
+                "sector_demand": -0.047765157401597015
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
+                  "n": 36
+                },
+                "nonmanufacturing_employment": {
+                  "median": 45.8,
+                  "scale": 0.8154299999999958,
+                  "n": 36
+                }
+              },
+              "dropped": []
+            },
+            "M2": {
+              "estimate": 5.1608886138336105,
+              "intercept": -0.010470649500026161,
+              "coefficients": {
+                "sector_demand": -0.0514833416916234
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
+                  "n": 36
+                },
+                "construction_employment": {
+                  "median": 42.5,
+                  "scale": 3.854760000000002,
+                  "n": 36
+                },
+                "services_employment": {
+                  "median": 46.4,
+                  "scale": 0.4447800000000063,
+                  "n": 36
+                }
+              },
+              "dropped": []
+            },
+            "M3": {
+              "estimate": 5.134220680713089,
+              "intercept": -0.008803645701659136,
+              "coefficients": {
+                "sector_demand": -0.06444225829586811,
+                "property_starts_cumulative_yoy": 0.0227077542006211
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
+                  "n": 36
+                },
+                "construction_employment": {
+                  "median": 42.5,
+                  "scale": 3.854760000000002,
+                  "n": 36
+                },
+                "services_employment": {
+                  "median": 46.4,
+                  "scale": 0.4447800000000063,
+                  "n": 36
+                },
+                "property_starts_cumulative_yoy": {
+                  "median": -22.9,
+                  "scale": 2.1497700000000015,
+                  "n": 36
+                }
+              },
+              "dropped": []
+            },
+            "M4": {
+              "estimate": 5.264319969838339,
+              "intercept": 0.00021607182289167665,
+              "coefficients": {
+                "sector_demand": -0.02659835402274718,
+                "property_starts_cumulative_yoy": 0.014171981032921407,
+                "manufacturing_production": -0.08874187263688318
+              },
+              "transforms": {
+                "manufacturing_employment": {
+                  "median": 48.150000000000006,
+                  "scale": 0.22239000000000841,
+                  "n": 36
+                },
+                "construction_employment": {
+                  "median": 42.5,
+                  "scale": 3.854760000000002,
+                  "n": 36
+                },
+                "services_employment": {
+                  "median": 46.4,
+                  "scale": 0.4447800000000063,
+                  "n": 36
+                },
+                "property_starts_cumulative_yoy": {
+                  "median": -22.9,
+                  "scale": 2.1497700000000015,
+                  "n": 36
+                },
+                "manufacturing_production": {
+                  "median": 50.8,
+                  "scale": 0.9636899999999978,
+                  "n": 36
+                }
+              },
+              "dropped": []
+            }
+          }
         }
       ],
-      "eligible_cases": 37,
+      "eligible_cases": 38,
       "exclusions": {
         "target_unavailable": 3,
         "prior_unavailable": 2,
@@ -5744,56 +6024,56 @@
       },
       "metrics": [
         {
-          "n": 18,
+          "n": 19,
           "first": "2025-02-01",
-          "last": "2026-10-01",
-          "mae": 0.1722222222222224,
-          "rmse": 0.20138409955990974,
-          "direction_accuracy": 0.16666666666666666,
-          "correlation": -0.4701984981824835,
+          "last": "2026-11-01",
+          "mae": 0.16842105263157914,
+          "rmse": 0.19735087641318627,
+          "direction_accuracy": 0.15789473684210525,
+          "correlation": -0.4712961541323528,
           "model": "M0",
           "status": "exploratory",
           "mae_improvement_vs_persistence": 0,
-          "mae_improvement_vs_pmi": 0.028633528785063422,
+          "mae_improvement_vs_pmi": 0.015466612834962867,
           "paired_mae_vs_pmi": {
-            "difference": -0.0050766936100437275,
+            "difference": -0.0026458251678090263,
             "interval": [
-              -0.04186537641275026,
-              0.03171198919266281
+              -0.03781240029879357,
+              0.03252074996317551
             ]
           },
           "halves": [
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-02-01",
-              "last": "2025-11-01",
-              "mae": 0.1888888888888891,
-              "rmse": 0.21343747458109522,
-              "direction_accuracy": 0.1111111111111111,
-              "correlation": -0.44883281169845823
+              "last": "2025-12-01",
+              "mae": 0.1700000000000002,
+              "rmse": 0.20248456731316614,
+              "direction_accuracy": 0.2,
+              "correlation": -0.41522739926870034
             },
             {
               "n": 9,
-              "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.1555555555555557,
-              "rmse": 0.18856180831641287,
-              "direction_accuracy": 0.2222222222222222,
-              "correlation": -0.5252257314388905
+              "first": "2026-02-01",
+              "last": "2026-11-01",
+              "mae": 0.16666666666666685,
+              "rmse": 0.19148542155126785,
+              "direction_accuracy": 0.1111111111111111,
+              "correlation": -0.6123724356957954
             }
           ]
         },
         {
-          "n": 18,
+          "n": 19,
           "first": "2025-02-01",
-          "last": "2026-10-01",
-          "mae": 0.17729891583226612,
-          "rmse": 0.21082657093654633,
-          "direction_accuracy": 0.5,
-          "correlation": -0.523257665503763,
+          "last": "2026-11-01",
+          "mae": 0.17106687779938817,
+          "rmse": 0.2056477864146358,
+          "direction_accuracy": 0.5263157894736842,
+          "correlation": -0.5249460699611634,
           "model": "M1",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.029477575800253897,
+          "mae_improvement_vs_persistence": -0.01570958693386615,
           "mae_improvement_vs_pmi": 0,
           "paired_mae_vs_pmi": {
             "difference": 0,
@@ -5804,142 +6084,142 @@
           },
           "halves": [
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-02-01",
-              "last": "2025-11-01",
-              "mae": 0.19019596707911696,
-              "rmse": 0.21951830908193867,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": -0.5379502214697147
+              "last": "2025-12-01",
+              "mae": 0.17664919209220412,
+              "rmse": 0.20897123485272456,
+              "direction_accuracy": 0.5,
+              "correlation": -0.47558427779201806
             },
             {
               "n": 9,
-              "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.1644018645854153,
-              "rmse": 0.2017607444562288,
-              "direction_accuracy": 0.4444444444444444,
-              "correlation": -0.5197650238860244
+              "first": "2026-02-01",
+              "last": "2026-11-01",
+              "mae": 0.164864306362926,
+              "rmse": 0.2018909108979478,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": -0.5951543347785778
             }
           ]
         },
         {
-          "n": 18,
+          "n": 19,
           "first": "2025-02-01",
-          "last": "2026-10-01",
-          "mae": 0.17978351939359058,
-          "rmse": 0.20959693255829456,
-          "direction_accuracy": 0.5,
-          "correlation": -0.5285259592858516,
+          "last": "2026-11-01",
+          "mae": 0.1735258927851706,
+          "rmse": 0.20448435248021607,
+          "direction_accuracy": 0.5263157894736842,
+          "correlation": -0.5269709592761979,
           "model": "M2",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.04390430615633134,
-          "mae_improvement_vs_pmi": -0.014013642157152395,
+          "mae_improvement_vs_persistence": -0.030309988411949318,
+          "mae_improvement_vs_pmi": -0.014374582721186746,
           "paired_mae_vs_pmi": {
-            "difference": 0.002484603561324455,
+            "difference": 0.0024590149857824286,
             "interval": [
-              -0.012526750894911044,
-              0.017495958017559952
+              -0.011766973284477155,
+              0.01668500325604201
             ]
           },
           "halves": [
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-02-01",
-              "last": "2025-11-01",
-              "mae": 0.19895580990635628,
-              "rmse": 0.22416051054050584,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": -0.5263713420092282
+              "last": "2025-12-01",
+              "mae": 0.18151202280215423,
+              "rmse": 0.2127986230449289,
+              "direction_accuracy": 0.5,
+              "correlation": -0.4797504239271763
             },
             {
               "n": 9,
-              "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.1606112288808249,
-              "rmse": 0.1939428106167185,
-              "direction_accuracy": 0.4444444444444444,
-              "correlation": -0.5363241329772682
+              "first": "2026-02-01",
+              "last": "2026-11-01",
+              "mae": 0.16465241498852212,
+              "rmse": 0.19483058682912596,
+              "direction_accuracy": 0.5555555555555556,
+              "correlation": -0.59790707112801
             }
           ]
         },
         {
-          "n": 18,
+          "n": 19,
           "first": "2025-02-01",
-          "last": "2026-10-01",
-          "mae": 0.18615590209680388,
-          "rmse": 0.2095574272815583,
-          "direction_accuracy": 0.4444444444444444,
-          "correlation": -0.46220161527808695,
+          "last": "2026-11-01",
+          "mae": 0.17815931149766098,
+          "rmse": 0.2041192544758872,
+          "direction_accuracy": 0.47368421052631576,
+          "correlation": -0.4479260891856436,
           "model": "M3",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": -0.08090523798144078,
-          "mae_improvement_vs_pmi": -0.049955106735773525,
+          "mae_improvement_vs_persistence": -0.05782091201736095,
+          "mae_improvement_vs_pmi": -0.041460005522460985,
           "paired_mae_vs_pmi": {
-            "difference": 0.008856986264537743,
+            "difference": 0.007092433698272808,
             "interval": [
-              -0.03290042276476173,
-              0.05061439529383722
+              -0.03289262344208933,
+              0.04707749083863495
             ]
           },
           "halves": [
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-02-01",
-              "last": "2025-11-01",
-              "mae": 0.2097697643257719,
-              "rmse": 0.2209694866093554,
-              "direction_accuracy": 0.3333333333333333,
-              "correlation": -0.41089997510289517
+              "last": "2025-12-01",
+              "mae": 0.19313387209393484,
+              "rmse": 0.21007906304898888,
+              "direction_accuracy": 0.3,
+              "correlation": -0.3728625251573353
             },
             {
               "n": 9,
-              "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.16254203986783583,
-              "rmse": 0.19748700373778805,
-              "direction_accuracy": 0.5555555555555556,
-              "correlation": -0.5654502173059744
+              "first": "2026-02-01",
+              "last": "2026-11-01",
+              "mae": 0.16152091083513445,
+              "rmse": 0.19728620033754618,
+              "direction_accuracy": 0.6666666666666666,
+              "correlation": -0.5598703935997122
             }
           ]
         },
         {
-          "n": 18,
+          "n": 19,
           "first": "2025-02-01",
-          "last": "2026-10-01",
-          "mae": 0.16911862805427688,
-          "rmse": 0.19048605256090834,
-          "direction_accuracy": 0.5,
-          "correlation": -0.4032762887436118,
+          "last": "2026-11-01",
+          "mae": 0.16886606709554333,
+          "rmse": 0.18919912991509363,
+          "direction_accuracy": 0.47368421052631576,
+          "correlation": -0.41408528289281066,
           "model": "M4",
           "status": "exploratory",
-          "mae_improvement_vs_persistence": 0.018020869362264214,
-          "mae_improvement_vs_pmi": 0.046138397065711434,
+          "mae_improvement_vs_persistence": -0.0026422733797875075,
+          "mae_improvement_vs_pmi": 0.0128652064745447,
           "paired_mae_vs_pmi": {
-            "difference": -0.008180287777989244,
+            "difference": -0.0022008107038448423,
             "interval": [
-              -0.06566938064093965,
-              0.04930880508496116
+              -0.05613509911158479,
+              0.05173347770389511
             ]
           },
           "halves": [
             {
-              "n": 9,
+              "n": 10,
               "first": "2025-02-01",
-              "last": "2025-11-01",
-              "mae": 0.19772425654570125,
-              "rmse": 0.21271452644969022,
-              "direction_accuracy": 0.4444444444444444,
-              "correlation": -0.3503013415284963
+              "last": "2025-12-01",
+              "mae": 0.1905026864709428,
+              "rmse": 0.20566468472807203,
+              "direction_accuracy": 0.4,
+              "correlation": -0.3472881578496969
             },
             {
               "n": 9,
-              "first": "2025-12-01",
-              "last": "2026-10-01",
-              "mae": 0.14051299956285254,
-              "rmse": 0.1652948961031717,
+              "first": "2026-02-01",
+              "last": "2026-11-01",
+              "mae": 0.14482537890065503,
+              "rmse": 0.16903329028099387,
               "direction_accuracy": 0.5555555555555556,
-              "correlation": -0.5011202504918303
+              "correlation": -0.513014165283597
             }
           ]
         }
@@ -5950,226 +6230,226 @@
     {
       "series_id": "construction_pmi_employment",
       "lag": -3,
-      "n": 39,
+      "n": 40,
       "first": "2023-02-01",
-      "last": "2026-07-01",
-      "pearson": -0.046763507333971686
+      "last": "2026-08-01",
+      "pearson": -0.05867155167503592
     },
     {
       "series_id": "construction_pmi_employment",
       "lag": -2,
-      "n": 40,
+      "n": 41,
       "first": "2023-02-01",
-      "last": "2026-08-01",
-      "pearson": -0.08753332865259776
+      "last": "2026-09-01",
+      "pearson": -0.09046965760261029
     },
     {
       "series_id": "construction_pmi_employment",
       "lag": -1,
-      "n": 41,
+      "n": 42,
       "first": "2023-02-01",
-      "last": "2026-09-01",
-      "pearson": 0.08888169185469615
+      "last": "2026-10-01",
+      "pearson": 0.09347570008370631
     },
     {
       "series_id": "construction_pmi_employment",
       "lag": 0,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": 0.3548812117866649
+      "last": "2026-11-01",
+      "pearson": 0.3580629063560007
     },
     {
       "series_id": "construction_pmi_employment",
       "lag": 1,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": 0.385912213414823
+      "last": "2026-11-01",
+      "pearson": 0.3890342044276513
     },
     {
       "series_id": "construction_pmi_employment",
       "lag": 2,
-      "n": 41,
+      "n": 42,
       "first": "2023-03-01",
-      "last": "2026-10-01",
-      "pearson": 0.1829939440476274
+      "last": "2026-11-01",
+      "pearson": 0.1823219326770129
     },
     {
       "series_id": "construction_pmi_employment",
       "lag": 3,
-      "n": 40,
+      "n": 41,
       "first": "2023-04-01",
-      "last": "2026-10-01",
-      "pearson": -0.027394771680580313
+      "last": "2026-11-01",
+      "pearson": -0.024597366062442224
     },
     {
       "series_id": "services_pmi_employment",
       "lag": -3,
-      "n": 39,
+      "n": 40,
       "first": "2023-02-01",
-      "last": "2026-07-01",
-      "pearson": 0.50055771019431
+      "last": "2026-08-01",
+      "pearson": 0.4957268048080759
     },
     {
       "series_id": "services_pmi_employment",
       "lag": -2,
-      "n": 40,
+      "n": 41,
       "first": "2023-02-01",
-      "last": "2026-08-01",
-      "pearson": 0.49800299964013406
+      "last": "2026-09-01",
+      "pearson": 0.49698542967628495
     },
     {
       "series_id": "services_pmi_employment",
       "lag": -1,
-      "n": 41,
+      "n": 42,
       "first": "2023-02-01",
-      "last": "2026-09-01",
-      "pearson": 0.35978855308529495
+      "last": "2026-10-01",
+      "pearson": 0.3602123635699201
     },
     {
       "series_id": "services_pmi_employment",
       "lag": 0,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": 0.2849211664993273
+      "last": "2026-11-01",
+      "pearson": 0.2862485877627175
     },
     {
       "series_id": "services_pmi_employment",
       "lag": 1,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": -0.018958650298946222
+      "last": "2026-11-01",
+      "pearson": -0.02007456063883002
     },
     {
       "series_id": "services_pmi_employment",
       "lag": 2,
-      "n": 41,
+      "n": 42,
       "first": "2023-03-01",
-      "last": "2026-10-01",
-      "pearson": 0.09704497816722811
+      "last": "2026-11-01",
+      "pearson": 0.10262686705399363
     },
     {
       "series_id": "services_pmi_employment",
       "lag": 3,
-      "n": 40,
+      "n": 41,
       "first": "2023-04-01",
-      "last": "2026-10-01",
-      "pearson": 0.16839589065597887
+      "last": "2026-11-01",
+      "pearson": 0.17660275404696316
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": -3,
-      "n": 36,
+      "n": 37,
       "first": "2023-02-01",
-      "last": "2026-07-01",
-      "pearson": 0.08627262002445785
+      "last": "2026-08-01",
+      "pearson": 0.06692579253115055
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": -2,
-      "n": 37,
+      "n": 38,
       "first": "2023-02-01",
-      "last": "2026-08-01",
-      "pearson": -0.00784399090170282
+      "last": "2026-09-01",
+      "pearson": -0.011899241172400847
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": -1,
-      "n": 38,
+      "n": 39,
       "first": "2023-02-01",
-      "last": "2026-09-01",
-      "pearson": 0.0031465351849684305
+      "last": "2026-10-01",
+      "pearson": 0.01680255644521646
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": 0,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": 0.21512574867896922
+      "last": "2026-11-01",
+      "pearson": 0.22069926979059953
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": 1,
-      "n": 38,
+      "n": 39,
       "first": "2023-03-01",
-      "last": "2026-10-01",
-      "pearson": 0.21832882380026772
+      "last": "2026-11-01",
+      "pearson": 0.22173831742020664
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": 2,
-      "n": 37,
+      "n": 38,
       "first": "2023-04-01",
-      "last": "2026-10-01",
-      "pearson": 0.3188033630984903
+      "last": "2026-11-01",
+      "pearson": 0.32234891539775595
     },
     {
       "series_id": "real_estate_starts_yoy",
       "lag": 3,
-      "n": 36,
+      "n": 37,
       "first": "2023-05-01",
-      "last": "2026-10-01",
-      "pearson": 0.35408602026648117
+      "last": "2026-11-01",
+      "pearson": 0.3586642515330458
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": -3,
-      "n": 39,
+      "n": 40,
       "first": "2023-02-01",
-      "last": "2026-07-01",
-      "pearson": -0.09207724432461384
+      "last": "2026-08-01",
+      "pearson": -0.10207200004279202
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": -2,
-      "n": 40,
+      "n": 41,
       "first": "2023-02-01",
-      "last": "2026-08-01",
-      "pearson": 0.07188983165312887
+      "last": "2026-09-01",
+      "pearson": 0.06919935673140411
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": -1,
-      "n": 41,
+      "n": 42,
       "first": "2023-02-01",
-      "last": "2026-09-01",
-      "pearson": 0.44727098000513654
+      "last": "2026-10-01",
+      "pearson": 0.4503659077535382
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": 0,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": 0.2621891894174416
+      "last": "2026-11-01",
+      "pearson": 0.2660197764240926
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": 1,
-      "n": 42,
+      "n": 43,
       "first": "2023-02-01",
-      "last": "2026-10-01",
-      "pearson": -0.21675912336292805
+      "last": "2026-11-01",
+      "pearson": -0.20400645170476697
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": 2,
-      "n": 41,
+      "n": 42,
       "first": "2023-03-01",
-      "last": "2026-10-01",
-      "pearson": -0.09217754331538519
+      "last": "2026-11-01",
+      "pearson": -0.09584181931053415
     },
     {
       "series_id": "manufacturing_pmi_production",
       "lag": 3,
-      "n": 40,
+      "n": 41,
       "first": "2023-04-01",
-      "last": "2026-10-01",
-      "pearson": 0.07864387783275407
+      "last": "2026-11-01",
+      "pearson": 0.08352970501306674
     }
   ]
 }

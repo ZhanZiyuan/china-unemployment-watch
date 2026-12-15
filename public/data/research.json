@@ -1,6 +1,6 @@
 {
   "schema_version": "research-1.0.0",
-  "dataset_version": "3345e0c6c3d4c7427931e22c81ba45c0af780d6cdf17d016775d7ffff4d829d5",
+  "dataset_version": "ffbf1de90b8da97d36f6bfa0cc250f7026041da308e2d6f4762c8c4e927235de",
   "series": [
     {
       "source_id": "nbs-pmi",
@@ -5837,6 +5837,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_completions_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -27.7,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房屋竣工面积(万平方米) yoy -27.7",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_completions_ytd",
       "observation_period": {
@@ -6635,6 +6654,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_completions_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 28475,
+      "unit": "sqm_10k",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房屋竣工面积(万平方米) ytd 28475",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_construction_yoy",
       "observation_period": {
@@ -7428,6 +7466,25 @@
       "published_at": "2026-11-16T02:00:00.000Z",
       "publication_date": "2026-11-16",
       "raw_sha256": "34b2b21607f8b272132184cd2c95fa8919c704ea660d195ea7de11120f42f45f",
+      "evidence": "房屋施工面积(万平方米) yoy -13.0",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_construction_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -13,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
       "evidence": "房屋施工面积(万平方米) yoy -13.0",
       "revision_id": null
     },
@@ -8231,6 +8288,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_construction_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 570679,
+      "unit": "sqm_10k",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房屋施工面积(万平方米) ytd 570679",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_funds_yoy",
       "observation_period": {
@@ -9025,6 +9101,25 @@
       "publication_date": "2026-11-16",
       "raw_sha256": "34b2b21607f8b272132184cd2c95fa8919c704ea660d195ea7de11120f42f45f",
       "evidence": "房地产开发企业本年到位资金(亿元) yoy -21.9",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_funds_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -22.5,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房地产开发企业本年到位资金(亿元) yoy -22.5",
       "revision_id": null
     },
     {
@@ -9827,6 +9922,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_funds_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 65999,
+      "unit": "cny_100m",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房地产开发企业本年到位资金(亿元) ytd 65999",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_investment_yoy",
       "observation_period": {
@@ -10621,6 +10735,25 @@
       "publication_date": "2026-11-16",
       "raw_sha256": "34b2b21607f8b272132184cd2c95fa8919c704ea660d195ea7de11120f42f45f",
       "evidence": "房地产开发投资(亿元) yoy -21.6",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_investment_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -22.1,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房地产开发投资(亿元) yoy -22.1",
       "revision_id": null
     },
     {
@@ -11423,6 +11556,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_investment_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 60761,
+      "unit": "cny_100m",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房地产开发投资(亿元) ytd 60761",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_sales_area_yoy",
       "observation_period": {
@@ -12217,6 +12369,25 @@
       "publication_date": "2026-11-16",
       "raw_sha256": "34b2b21607f8b272132184cd2c95fa8919c704ea660d195ea7de11120f42f45f",
       "evidence": "新建商品房销售面积(万平方米) yoy -13.7",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_sales_area_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -14.6,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "新建商品房销售面积(万平方米) yoy -14.6",
       "revision_id": null
     },
     {
@@ -13019,6 +13190,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_sales_area_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 66377,
+      "unit": "sqm_10k",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "新建商品房销售面积(万平方米) ytd 66377",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_sales_value_yoy",
       "observation_period": {
@@ -13813,6 +14003,25 @@
       "publication_date": "2026-11-16",
       "raw_sha256": "34b2b21607f8b272132184cd2c95fa8919c704ea660d195ea7de11120f42f45f",
       "evidence": "新建商品房销售额(亿元) yoy -14.3",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_sales_value_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -14.7,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "新建商品房销售额(亿元) yoy -14.7",
       "revision_id": null
     },
     {
@@ -14615,6 +14824,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_sales_value_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 63479,
+      "unit": "cny_100m",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "新建商品房销售额(亿元) ytd 63479",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_starts_yoy",
       "observation_period": {
@@ -15413,6 +15641,25 @@
     },
     {
       "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_starts_yoy",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": -24.8,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房屋新开工面积(万平方米) yoy -24.8",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202303/t20230315_1937196.html",
       "series_id": "real_estate_starts_ytd",
       "observation_period": {
@@ -16207,6 +16454,25 @@
       "publication_date": "2026-11-16",
       "raw_sha256": "34b2b21607f8b272132184cd2c95fa8919c704ea660d195ea7de11120f42f45f",
       "evidence": "房屋新开工面积(万平方米) ytd 37036",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-real-estate",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966081.html",
+      "series_id": "real_estate_starts_ytd",
+      "observation_period": {
+        "start": "2026-01-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 40125,
+      "unit": "sqm_10k",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:56.451Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "b3232385ba4f29b68f860d989d85f38f5b856e21ed1d34bfbc1fd4d7d3791ecb",
+      "evidence": "房屋新开工面积(万平方米) ytd 40125",
       "revision_id": null
     },
     {
@@ -18948,100 +19214,100 @@
     },
     {
       "series_id": "real_estate_investment_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_investment_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_starts_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_starts_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_construction_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_construction_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_completions_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_completions_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_sales_area_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_sales_area_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_sales_value_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_sales_value_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_funds_ytd",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {
       "series_id": "real_estate_funds_yoy",
-      "count": 42,
+      "count": 43,
       "first": "2023-01-01",
-      "last": "2026-10-31",
+      "last": "2026-11-30",
       "missing": []
     },
     {

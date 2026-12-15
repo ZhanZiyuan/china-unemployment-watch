@@ -1,6 +1,6 @@
 {
-  "attempted_at": "2026-12-14T19:04:32.778Z",
-  "completed_at": "2026-12-14T19:04:42.182Z",
+  "attempted_at": "2026-12-15T22:58:49.435Z",
+  "completed_at": "2026-12-15T22:59:01.745Z",
   "source_status": {
     "nbs-pmi": "available",
     "nbs-real-estate": "available",
@@ -9,6 +9,6 @@
     "financial": "unconnected"
   },
   "stale_series": [],
-  "dataset_version": "3345e0c6c3d4c7427931e22c81ba45c0af780d6cdf17d016775d7ffff4d829d5",
+  "dataset_version": "ffbf1de90b8da97d36f6bfa0cc250f7026041da308e2d6f4762c8c4e927235de",
   "result": "success"
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "d9136561ffb4e4000cfe6b3300e9b00eed55d5a1a33fe01cc3916c1f1dda2386",
+  "dataset_version": "a0ea1714b90869fe75d93680c92f1b841bef64d25be59a36a1bf012d028af349",
   "algorithm_version": "pmi-demand-1.0.0",
-  "generated_at": "2026-12-12T02:11:09.499Z",
+  "generated_at": "2026-12-15T22:58:48.270Z",
   "time_zone": "Asia/Shanghai",
   "observation_start": "2023-01-01",
   "observation_end": "2026-11-30",
@@ -810,6 +810,25 @@
     },
     {
       "source_id": "nbs-labour",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html",
+      "series_id": "city_unemployment",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 5,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:39.365Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "a7b0e9527be2decffdc6eaf12c8263c5923906a00979dc6f4d1c482da59f3d10",
+      "evidence": "31个大城市城镇调查失业率为5.0%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-labour",
       "source_url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202303/t20230315_1937190.html",
       "series_id": "urban_unemployment",
       "observation_period": {
@@ -1603,6 +1622,25 @@
       "published_at": "2026-11-16T02:00:00.000Z",
       "publication_date": "2026-11-16",
       "raw_sha256": "9f72c2a09bd143ea147cdab267bd71b941203fb521d1f4201607361466744518",
+      "evidence": "全国城镇调查失业率为5.1%",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-labour",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html",
+      "series_id": "urban_unemployment",
+      "observation_period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "frequency": "monthly",
+      "value": 5.1,
+      "unit": "percent",
+      "status": "observed",
+      "fetched_at": "2026-12-15T22:58:39.365Z",
+      "published_at": "2026-12-15T02:00:00.000Z",
+      "publication_date": "2026-12-15",
+      "raw_sha256": "a7b0e9527be2decffdc6eaf12c8263c5923906a00979dc6f4d1c482da59f3d10",
       "evidence": "全国城镇调查失业率为5.1%",
       "revision_id": null
     },
@@ -3397,9 +3435,9 @@
     {
       "series_id": "urban_unemployment",
       "first": "2023-02-01",
-      "last": "2026-10-31",
-      "fetched_at": "2026-11-17T13:32:16.671Z",
-      "available": 42,
+      "last": "2026-11-30",
+      "fetched_at": "2026-12-15T22:58:39.365Z",
+      "available": 43,
       "missing": [
         {
           "start": "2023-01-01",
@@ -3419,16 +3457,16 @@
         }
       ],
       "not_yet_published": {
-        "start": "2026-11-01",
+        "start": "2026-12-01",
         "end": "2026-12-31"
       }
     },
     {
       "series_id": "city_unemployment",
       "first": "2023-02-01",
-      "last": "2026-10-31",
-      "fetched_at": "2026-11-17T13:32:16.671Z",
-      "available": 42,
+      "last": "2026-11-30",
+      "fetched_at": "2026-12-15T22:58:39.365Z",
+      "available": 43,
       "missing": [
         {
           "start": "2023-01-01",
@@ -3448,7 +3486,7 @@
         }
       ],
       "not_yet_published": {
-        "start": "2026-11-01",
+        "start": "2026-12-01",
         "end": "2026-12-31"
       }
     },
