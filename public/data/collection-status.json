@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-24T10:14:42.697Z",
-  "completed_at": "2026-12-24T10:15:00.140Z",
-  "attempted_at_shanghai": "2026-12-24T18:14:42+08:00",
+  "attempted_at": "2026-12-25T10:24:05.728Z",
+  "completed_at": "2026-12-25T10:24:24.397Z",
+  "attempted_at_shanghai": "2026-12-25T18:24:05+08:00",
   "dataset_version": "a0ea1714b90869fe75d93680c92f1b841bef64d25be59a36a1bf012d028af349",
   "result": "success",
   "source_status": {
     "nbs-labour": "verified",
     "nbs-pmi": "verified"
   },
-  "workflow_url": "https://github.com/ZhanZiyuan/china-unemployment-watch/actions/runs/51563392451"
+  "workflow_url": "https://github.com/ZhanZiyuan/china-unemployment-watch/actions/runs/51769987614"
 }
