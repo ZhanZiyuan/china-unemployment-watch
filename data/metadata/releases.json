@@ -538,5 +538,11 @@
     "listedDate": "2026-12-15",
     "title": "11月份经济运行总体平稳 向新向优态势明显",
     "kind": "nbs-labour"
+  },
+  "4def1cd582a0686d1f311cce5b9b57b9d785832ce27fa4d4f1d5231d5e7270f3": {
+    "suffix": "202612/t20261231_1966220.html",
+    "listedDate": "2026-12-31",
+    "title": "2026年12月中国采购经理指数运行情况",
+    "kind": "nbs-pmi"
   }
 }

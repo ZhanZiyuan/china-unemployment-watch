@@ -2528,6 +2528,25 @@
   },
   {
     "source_id": "nbs-pmi",
+    "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261231_1966220.html",
+    "series_id": "manufacturing_pmi_employment",
+    "observation_period": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    },
+    "frequency": "monthly",
+    "value": 48.2,
+    "unit": "diffusion_points",
+    "status": "observed",
+    "fetched_at": "2026-12-31T10:45:48.012Z",
+    "published_at": "2026-12-31T01:30:00.000Z",
+    "publication_date": "2026-12-31",
+    "raw_sha256": "4def1cd582a0686d1f311cce5b9b57b9d785832ce27fa4d4f1d5231d5e7270f3",
+    "evidence": "2026年12月 制造业从业人员 48.2",
+    "revision_id": null
+  },
+  {
+    "source_id": "nbs-pmi",
     "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901737.html",
     "series_id": "nonmanufacturing_pmi_employment",
     "observation_period": {
@@ -3417,6 +3436,25 @@
     "publication_date": "2026-11-30",
     "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
     "evidence": "2026年11月 从业人员 45.8",
+    "revision_id": null
+  },
+  {
+    "source_id": "nbs-pmi",
+    "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261231_1966220.html",
+    "series_id": "nonmanufacturing_pmi_employment",
+    "observation_period": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    },
+    "frequency": "monthly",
+    "value": 45.7,
+    "unit": "diffusion_points",
+    "status": "observed",
+    "fetched_at": "2026-12-31T10:45:48.012Z",
+    "published_at": "2026-12-31T01:30:00.000Z",
+    "publication_date": "2026-12-31",
+    "raw_sha256": "4def1cd582a0686d1f311cce5b9b57b9d785832ce27fa4d4f1d5231d5e7270f3",
+    "evidence": "2026年12月 从业人员 45.7",
     "revision_id": null
   }
 ]

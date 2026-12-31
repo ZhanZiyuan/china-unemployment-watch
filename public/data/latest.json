@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "a0ea1714b90869fe75d93680c92f1b841bef64d25be59a36a1bf012d028af349",
+  "dataset_version": "7e43853b08e2d139c9700cbed47d42c83027171f05e253f0a531c27f04bf59e6",
   "algorithm_version": "pmi-demand-1.0.0",
-  "generated_at": "2026-12-15T22:58:48.270Z",
+  "generated_at": "2026-12-31T10:45:57.884Z",
   "time_zone": "Asia/Shanghai",
   "observation_start": "2023-01-01",
-  "observation_end": "2026-11-30",
+  "observation_end": "2026-12-31",
   "initial_end": "2026-11-17",
   "quality_status": "partial_coverage",
   "quality_flags": [],
@@ -2539,6 +2539,25 @@
     },
     {
       "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261231_1966220.html",
+      "series_id": "manufacturing_pmi_employment",
+      "observation_period": {
+        "start": "2026-12-01",
+        "end": "2026-12-31"
+      },
+      "frequency": "monthly",
+      "value": 48.2,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-12-31T10:45:48.012Z",
+      "published_at": "2026-12-31T01:30:00.000Z",
+      "publication_date": "2026-12-31",
+      "raw_sha256": "4def1cd582a0686d1f311cce5b9b57b9d785832ce27fa4d4f1d5231d5e7270f3",
+      "evidence": "2026年12月 制造业从业人员 48.2",
+      "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
       "source_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901737.html",
       "series_id": "nonmanufacturing_pmi_employment",
       "observation_period": {
@@ -3429,6 +3448,25 @@
       "raw_sha256": "3f16fa4cadac999c31aab4ddab949a88620bf7b3c0bdecac5d3b326776bdfe00",
       "evidence": "2026年11月 从业人员 45.8",
       "revision_id": null
+    },
+    {
+      "source_id": "nbs-pmi",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261231_1966220.html",
+      "series_id": "nonmanufacturing_pmi_employment",
+      "observation_period": {
+        "start": "2026-12-01",
+        "end": "2026-12-31"
+      },
+      "frequency": "monthly",
+      "value": 45.7,
+      "unit": "diffusion_points",
+      "status": "observed",
+      "fetched_at": "2026-12-31T10:45:48.012Z",
+      "published_at": "2026-12-31T01:30:00.000Z",
+      "publication_date": "2026-12-31",
+      "raw_sha256": "4def1cd582a0686d1f311cce5b9b57b9d785832ce27fa4d4f1d5231d5e7270f3",
+      "evidence": "2026年12月 从业人员 45.7",
+      "revision_id": null
     }
   ],
   "coverage": [
@@ -3493,26 +3531,20 @@
     {
       "series_id": "manufacturing_pmi_employment",
       "first": "2023-01-01",
-      "last": "2026-11-30",
-      "fetched_at": "2026-11-30T13:30:21.026Z",
-      "available": 47,
+      "last": "2026-12-31",
+      "fetched_at": "2026-12-31T10:45:48.012Z",
+      "available": 48,
       "missing": [],
-      "not_yet_published": {
-        "start": "2026-12-01",
-        "end": "2026-12-31"
-      }
+      "not_yet_published": null
     },
     {
       "series_id": "nonmanufacturing_pmi_employment",
       "first": "2023-01-01",
-      "last": "2026-11-30",
-      "fetched_at": "2026-11-30T13:30:21.026Z",
-      "available": 47,
+      "last": "2026-12-31",
+      "fetched_at": "2026-12-31T10:45:48.012Z",
+      "available": 48,
       "missing": [],
-      "not_yet_published": {
-        "start": "2026-12-01",
-        "end": "2026-12-31"
-      }
+      "not_yet_published": null
     }
   ],
   "indices": [
@@ -3855,6 +3887,13 @@
             "end": "2026-11-30"
           },
           "value": 0.0337
+        },
+        {
+          "observation_period": {
+            "start": "2026-12-01",
+            "end": "2026-12-31"
+          },
+          "value": -0.371
         }
       ]
     },
