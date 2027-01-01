@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "7e43853b08e2d139c9700cbed47d42c83027171f05e253f0a531c27f04bf59e6",
+  "dataset_version": "a309adcb4f28ee24249e5afad182938be47806aa300cf5eb6b98b9dca0a6a1da",
   "algorithm_version": "pmi-demand-1.0.0",
-  "generated_at": "2026-12-31T10:45:57.884Z",
+  "generated_at": "2027-01-01T10:58:38.300Z",
   "time_zone": "Asia/Shanghai",
   "observation_start": "2023-01-01",
   "observation_end": "2026-12-31",
@@ -3496,7 +3496,7 @@
       ],
       "not_yet_published": {
         "start": "2026-12-01",
-        "end": "2026-12-31"
+        "end": "2027-01-31"
       }
     },
     {
@@ -3525,7 +3525,7 @@
       ],
       "not_yet_published": {
         "start": "2026-12-01",
-        "end": "2026-12-31"
+        "end": "2027-01-31"
       }
     },
     {
@@ -3535,7 +3535,10 @@
       "fetched_at": "2026-12-31T10:45:48.012Z",
       "available": 48,
       "missing": [],
-      "not_yet_published": null
+      "not_yet_published": {
+        "start": "2027-01-01",
+        "end": "2027-01-31"
+      }
     },
     {
       "series_id": "nonmanufacturing_pmi_employment",
@@ -3544,7 +3547,10 @@
       "fetched_at": "2026-12-31T10:45:48.012Z",
       "available": 48,
       "missing": [],
-      "not_yet_published": null
+      "not_yet_published": {
+        "start": "2027-01-01",
+        "end": "2027-01-31"
+      }
     }
   ],
   "indices": [
